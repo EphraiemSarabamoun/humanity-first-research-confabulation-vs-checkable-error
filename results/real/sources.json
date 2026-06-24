@@ -1,0 +1,18 @@
+{
+  "metrics": {
+    "*probemetrics*": {"csv": "probe_metrics.csv"},
+    "*transfer*":     {"csv": "transfer.csv"},
+    "*groupscores*":  {"csv": "probe_a_groupscores.csv"},
+    "*matrix*":       {"csv": "matrix.csv"},
+    "*entity*":       {"csv": "entity_robust.csv"},
+    "*sanity*":       {"csv": "sanity.csv"},
+    "*distinct*":     {"csv": "distinctness.csv"},
+    "*control*":      {"csv": "control_rc.csv"},
+    "*layerwise*":    {"csv": "layerwise.csv"},
+    "*":              {"csv": "probe_metrics.csv"}
+  },
+  "per_example": [
+    "analysis_points.csv",
+    "eval_points.jsonl"
+  ]
+}

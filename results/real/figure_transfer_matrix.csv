@@ -1,0 +1,9 @@
+train_probe,test_task,model,auc
+A,CCvsCI,qwen2.5-7b-instruct,0.9057
+A,CFvsAB,qwen2.5-7b-instruct,0.3404
+C,CCvsCI,qwen2.5-7b-instruct,0.1334
+C,CFvsAB,qwen2.5-7b-instruct,0.9429
+A,CCvsCI,mistral-7b-instruct-v0.3,0.9346
+A,CFvsAB,mistral-7b-instruct-v0.3,0.5617
+C,CCvsCI,mistral-7b-instruct-v0.3,0.7381
+C,CFvsAB,mistral-7b-instruct-v0.3,0.9748

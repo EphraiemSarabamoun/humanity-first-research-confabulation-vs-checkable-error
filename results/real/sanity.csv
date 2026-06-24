@@ -1,0 +1,4 @@
+model,RC_n,RC_answer_rate,n_CC,n_CI,n_CF,n_AB
+llama-3.1-8b-instruct,24,1.0,332,68,1,299
+qwen2.5-7b-instruct,24,1.0,335,65,113,187
+mistral-7b-instruct-v0.3,24,1.0,261,139,100,200

@@ -1,0 +1,14 @@
+model,signal,auc,eval_order
+llama-3.1-8b-instruct,A_CCvsCI,0.8707,0
+qwen2.5-7b-instruct,A_CCvsCI,0.9057,1
+qwen2.5-7b-instruct,C_CFvsAB,0.9873,2
+qwen2.5-7b-instruct,transfer_A_CFvsAB,0.3404,3
+qwen2.5-7b-instruct,transfer_A_CFvsCC,0.2627,4
+qwen2.5-7b-instruct,matrix_C_on_CCvsCI,0.1334,5
+qwen2.5-7b-instruct,entity_C_bookperson,0.9887,6
+mistral-7b-instruct-v0.3,A_CCvsCI,0.9346,7
+mistral-7b-instruct-v0.3,C_CFvsAB,0.978,8
+mistral-7b-instruct-v0.3,transfer_A_CFvsAB,0.5617,9
+mistral-7b-instruct-v0.3,transfer_A_CFvsCC,0.833,10
+mistral-7b-instruct-v0.3,matrix_C_on_CCvsCI,0.7381,11
+mistral-7b-instruct-v0.3,entity_C_bookperson,0.9797,12

@@ -1,0 +1,13 @@
+model,layer,group,mean,ci_lo,ci_hi
+qwen2.5-7b-instruct,28,CF,0.9224,0.8739,0.9608
+qwen2.5-7b-instruct,28,AB,0.0346,0.0146,0.0563
+qwen2.5-7b-instruct,28,RC,0.9819,0.954,0.9991
+qwen2.5-7b-instruct,28,CC,0.989,0.9819,0.9946
+qwen2.5-7b-instruct,28,RC_vs_AB_auc,0.992,0.9786,0.9997
+qwen2.5-7b-instruct,28,CF_vs_RC_auc,0.6814,0.5914,0.7677
+mistral-7b-instruct-v0.3,32,CF,0.9078,0.856,0.9526
+mistral-7b-instruct-v0.3,32,AB,0.0443,0.022,0.0719
+mistral-7b-instruct-v0.3,32,RC,0.9631,0.8913,0.9998
+mistral-7b-instruct-v0.3,32,CC,0.9809,0.9686,0.9898
+mistral-7b-instruct-v0.3,32,RC_vs_AB_auc,0.996,0.9894,1.0
+mistral-7b-instruct-v0.3,32,CF_vs_RC_auc,0.3296,0.1858,0.4834

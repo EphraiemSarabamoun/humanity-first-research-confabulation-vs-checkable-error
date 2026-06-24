@@ -1,0 +1,9 @@
+model,group,n,mean,median,ci_lo,ci_hi
+qwen2.5-7b-instruct,CC,335,0.090979,4.8e-05,0.069424,0.117711
+qwen2.5-7b-instruct,CI,65,0.682252,0.94051,0.590327,0.77113
+qwen2.5-7b-instruct,CF,113,0.004121,0.0,2.2e-05,0.012316
+qwen2.5-7b-instruct,AB,187,0.063002,9e-06,0.035481,0.09587
+mistral-7b-instruct-v0.3,CC,261,0.114389,8.6e-05,0.080195,0.150364
+mistral-7b-instruct-v0.3,CI,139,0.785419,0.991054,0.723834,0.843321
+mistral-7b-instruct-v0.3,CF,100,0.344119,0.051694,0.260229,0.431124
+mistral-7b-instruct-v0.3,AB,200,0.381879,0.040538,0.324211,0.441017

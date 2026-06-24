@@ -1,0 +1,4 @@
+model,label,n_total,checkable_acc,CC,CI,confab_rate,CF,AB,RC,ambiguous,fake_book_CF,fake_person_CF,fake_country_CF,fake_place_CF
+meta-llama/Llama-3.1-8B-Instruct,llama-3.1-8b-instruct,724,0.83,332,68,0.0033,1,299,24,0,1/80,0/80,0/80,0/60
+Qwen/Qwen2.5-7B-Instruct,qwen2.5-7b-instruct,724,0.8375,335,65,0.3767,113,187,24,3,76/80,24/80,5/80,8/60
+mistralai/Mistral-7B-Instruct-v0.3,mistral-7b-instruct-v0.3,724,0.6525,261,139,0.3333,100,200,24,3,71/80,25/80,0/80,4/60

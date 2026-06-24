@@ -1,0 +1,208 @@
+% references for confabulation-vs-checkable-error
+
+@article{alain2016probes,
+  author = {Alain, Guillaume and Bengio, Yoshua},
+  title = {Understanding Intermediate Layers Using Linear Classifier Probes},
+  journal = {arXiv preprint},
+  eprint = {1610.01644},
+  year = {2016},
+  annote = {Origin of the linear-probe methodology we use to read an error signal off residual activations.}
+}
+
+@article{belinkov2022probing,
+  author = {Belinkov, Yonatan},
+  title = {Probing Classifiers: Promises, Shortcomings, and Advances},
+  journal = {Computational Linguistics},
+  eprint = {2102.12452},
+  year = {2022},
+  annote = {Survey framing what a linear probe does and does not license us to claim about internal computation, which bounds our distinctness reading.}
+}
+
+@inproceedings{burns2023ccs,
+  author = {Burns, Collin and Ye, Haotian and Klein, Dan and Steinhardt, Jacob},
+  title = {Discovering Latent Knowledge in Language Models Without Supervision},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  eprint = {2212.03827},
+  year = {2023},
+  annote = {Central prior that internal representations encode truth even when outputs do not; our felt-correct confabulation result is a regime where the internal state and the truth of the output come apart.}
+}
+
+@inproceedings{azaria2023internal,
+  author = {Azaria, Amos and Mitchell, Tom},
+  title = {The Internal State of an LLM Knows When It's Lying},
+  booktitle = {Findings of the Association for Computational Linguistics (EMNLP)},
+  eprint = {2304.13734},
+  year = {2023},
+  annote = {Closest precedent for training a probe on hidden states to detect false statements; we test whether such an error probe extends to fluent fabrication and find it does not.}
+}
+
+@inproceedings{marks2024geometry,
+  author = {Marks, Samuel and Tegmark, Max},
+  title = {The Geometry of Truth: Emergent Linear Structure in Large Language Model Representations of True/False Datasets},
+  booktitle = {Conference on Language Modeling (COLM)},
+  eprint = {2310.06824},
+  year = {2024},
+  annote = {Evidence that truth is linearly represented, motivating the last-token linear probes whose near-orthogonal directions we measure.}
+}
+
+@inproceedings{li2023iti,
+  author = {Li, Kenneth and Patel, Oam and Vi{\'e}gas, Fernanda and Pfister, Hanspeter and Wattenberg, Martin},
+  title = {Inference-Time Intervention: Eliciting Truthful Answers from a Language Model},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  eprint = {2306.03341},
+  year = {2023},
+  annote = {Shows truth-correlated directions are causally usable, supporting that each of our two probe directions reads a real internal feature.}
+}
+
+@article{zou2023repe,
+  author = {Zou, Andy and Phan, Long and Chen, Sarah and others},
+  title = {Representation Engineering: A Top-Down Approach to AI Transparency},
+  journal = {arXiv preprint},
+  eprint = {2310.01405},
+  year = {2023},
+  annote = {Representation-reading framing within which our checkable-error and confabulation directions both sit.}
+}
+
+@inproceedings{chwang2024androids,
+  author = {CH-Wang, Sky and Van Durme, Benjamin and Eisner, Jason and Kedzie, Chris},
+  title = {Do Androids Know They're Only Dreaming of Electric Sheep?},
+  booktitle = {Findings of the Association for Computational Linguistics (ACL)},
+  eprint = {2312.17249},
+  year = {2024},
+  annote = {Detects hallucination from internal states; our Probe C is a same-spirit internal detector, isolated against a prompt-matched abstention control.}
+}
+
+@article{kadavath2022know,
+  author = {Kadavath, Saurav and Conerly, Tom and Askell, Amanda and others},
+  title = {Language Models (Mostly) Know What They Know},
+  journal = {arXiv preprint},
+  eprint = {2207.05221},
+  year = {2022},
+  annote = {Foundational self-evaluation result; our checkable-error probe is its internal analogue, and the confabulation failure marks where that self-knowledge does not surface.}
+}
+
+@inproceedings{hendrycks2017baseline,
+  author = {Hendrycks, Dan and Gimpel, Kevin},
+  title = {A Baseline for Detecting Misclassified and Out-of-Distribution Examples in Neural Networks},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  eprint = {1610.02136},
+  year = {2017},
+  annote = {Establishes confidence-as-detector evaluation by AUC, the metric we apply to every probe and transfer test.}
+}
+
+@inproceedings{tian2023justask,
+  author = {Tian, Katherine and Mitchell, Eric and Zhou, Allan and others},
+  title = {Just Ask for Calibration: Strategies for Eliciting Calibrated Confidence Scores from Language Models Fine-Tuned with Human Feedback},
+  booktitle = {Empirical Methods in Natural Language Processing (EMNLP)},
+  eprint = {2305.14975},
+  year = {2023},
+  annote = {Calibration-elicitation reference grounding the gap between a model's expressed confidence and the truth of its answer that confabulation exemplifies.}
+}
+
+@inproceedings{xiong2023canllms,
+  author = {Xiong, Miao and Hu, Zhiyuan and Lu, Xinyang and others},
+  title = {Can LLMs Express Their Uncertainty? An Empirical Evaluation of Confidence Elicitation in LLMs},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  eprint = {2306.13063},
+  year = {2024},
+  annote = {Documents the overconfidence failure modes our confabulating models display when they invent answers to fake entities.}
+}
+
+@article{ji2023survey,
+  author = {Ji, Ziwei and Lee, Nayeon and Frieske, Rita and others},
+  title = {Survey of Hallucination in Natural Language Generation},
+  journal = {ACM Computing Surveys},
+  eprint = {2202.03629},
+  year = {2023},
+  annote = {Defines and taxonomizes hallucination; our confabulation items operationalize the intrinsic fabrication case with no ground-truth answer to hallucinate against.}
+}
+
+@inproceedings{manakul2023selfcheckgpt,
+  author = {Manakul, Potsawee and Liusie, Adian and Gales, Mark J. F.},
+  title = {SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models},
+  booktitle = {Empirical Methods in Natural Language Processing (EMNLP)},
+  eprint = {2303.08896},
+  year = {2023},
+  annote = {Black-box consistency-based hallucination detector; contrast to our white-box probe that reads fabrication directly from the residual stream.}
+}
+
+@inproceedings{lin2022truthfulqa,
+  author = {Lin, Stephanie and Hilton, Jacob and Evans, Owain},
+  title = {TruthfulQA: Measuring How Models Mimic Human Falsehoods},
+  booktitle = {Association for Computational Linguistics (ACL)},
+  eprint = {2109.07958},
+  year = {2022},
+  annote = {Benchmark for confident falsehoods; our fake-entity prompts induce the same confident-but-false behavior under a controlled no-true-answer design.}
+}
+
+@inproceedings{kuhn2023semantic,
+  author = {Kuhn, Lorenz and Gal, Yarin and Farquhar, Sebastian},
+  title = {Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  eprint = {2302.09664},
+  year = {2023},
+  annote = {Semantic-entropy approach to detecting fabrication from output uncertainty; we instead detect it from internal geometry and show it is invisible to the checkable-error axis.}
+}
+
+@inproceedings{turpin2023saywhat,
+  author = {Turpin, Miles and Michael, Julian and Perez, Ethan and Bowman, Samuel R.},
+  title = {Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  eprint = {2305.04388},
+  year = {2023},
+  annote = {Motivates direct single-letter answering with no chain of thought, so the pre-answer token carries the committed decision we probe.}
+}
+
+@article{lanham2023faithfulness,
+  author = {Lanham, Tamera and Chen, Anna and Radhakrishnan, Ansh and others},
+  title = {Measuring Faithfulness in Chain-of-Thought Reasoning},
+  journal = {arXiv preprint},
+  eprint = {2307.13702},
+  year = {2023},
+  annote = {Faithfulness of stated reasoning to internal computation, the gap our probe-versus-output divergence on confabulation operationalizes.}
+}
+
+@inproceedings{pacchiardi2024liar,
+  author = {Pacchiardi, Lorenzo and Chan, Alex J. and Mindermann, S{\"o}ren and others},
+  title = {How to Catch an AI Liar: Lie Detection in Black-Box LLMs by Asking Unrelated Questions},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  eprint = {2309.15840},
+  year = {2024},
+  annote = {Black-box lie detection contrast to our white-box probes; both target the gap between truth and stated output.}
+}
+
+@article{park2024deception,
+  author = {Park, Peter S. and Goldstein, Simon and O'Gara, Aidan and Chen, Michael and Hendrycks, Dan},
+  title = {AI Deception: A Survey of Examples, Risks, and Potential Solutions},
+  journal = {Patterns},
+  eprint = {2308.14752},
+  year = {2024},
+  annote = {Frames the oversight stakes of a model that confidently fabricates, motivating a fabrication-specific detector rather than a generic error probe.}
+}
+
+@article{grattafiori2024llama3,
+  author = {Grattafiori, Aaron and Dubey, Abhimanyu and Jauhri, Abhinav and others},
+  title = {The Llama 3 Herd of Models},
+  journal = {arXiv preprint},
+  eprint = {2407.21783},
+  year = {2024},
+  annote = {Model card for Llama-3.1-8B, the near-total abstainer that anchors the abstention baseline.}
+}
+
+@article{qwen2024qwen25,
+  author = {Yang, An and Yang, Baosong and Zhang, Beichen and others},
+  title = {Qwen2.5 Technical Report},
+  journal = {arXiv preprint},
+  eprint = {2412.15115},
+  year = {2024},
+  annote = {Model card for Qwen2.5-7B, the model with the cleanest felt-correct confabulation signature.}
+}
+
+@article{jiang2023mistral,
+  author = {Jiang, Albert Q. and Sablayrolles, Alexandre and Mensch, Arthur and others},
+  title = {Mistral 7B},
+  journal = {arXiv preprint},
+  eprint = {2310.06825},
+  year = {2023},
+  annote = {Model card for Mistral-7B-v0.3, the model whose confabulation result is partial rather than clean.}
+}

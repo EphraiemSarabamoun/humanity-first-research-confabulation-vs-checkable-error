@@ -1,0 +1,9 @@
+model,common_layer,train_probe,test_task,auc
+qwen2.5-7b-instruct,14,A,CCvsCI,0.9057
+qwen2.5-7b-instruct,14,A,CFvsAB,0.3404
+qwen2.5-7b-instruct,14,C,CFvsAB,0.9429
+qwen2.5-7b-instruct,14,C,CCvsCI,0.1334
+mistral-7b-instruct-v0.3,24,A,CCvsCI,0.9346
+mistral-7b-instruct-v0.3,24,A,CFvsAB,0.5617
+mistral-7b-instruct-v0.3,24,C,CFvsAB,0.9748
+mistral-7b-instruct-v0.3,24,C,CCvsCI,0.7381

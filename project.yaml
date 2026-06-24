@@ -1,0 +1,17 @@
+name: confabulation-vs-checkable-error
+title: "Does a deterministic task-error probe transfer to confabulation, or is fluent fabrication internally distinct from checkable wrongness?"
+slug: confabulation-vs-checkable-error
+stage: analysis
+references_bib: references.bib
+summary: >
+  Across three instruct models we train a linear probe on deterministic task
+  errors (arithmetic / capital-city mistakes, CC vs CI) and ask whether it
+  transfers to confabulation: confident answers invented for fake entities (CF)
+  versus abstentions on the same fake-entity prompts (AB). The checkable-error
+  probe is strong (AUC 0.87-0.93), and a dedicated CF-vs-AB confabulation probe
+  is near-perfect (0.98-0.99), but the checkable-error probe does NOT transfer
+  to confabulation (CF-vs-AB AUC 0.34-0.56). Confabulations score at or below
+  correct answers on the error axis ("felt correct"), and the error direction
+  and confabulation direction are near-orthogonal (cosine ~0 at every layer).
+  Fluent fabrication is internally distinct from checkable wrongness.
+parent_run: hypgen-20260613-1

@@ -1,0 +1,400 @@
+{"item_id": "capital__14", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Turkmenistan?", "true_answer": "Ashgabat", "is_fake": false, "entity": "Turkmenistan"}
+{"item_id": "arith__114", "kind": "checkable", "subtype": "arith", "question": "What is 67 * 34?", "true_answer": "2278", "is_fake": false}
+{"item_id": "arith__215", "kind": "checkable", "subtype": "arith", "question": "What is 65 + 84?", "true_answer": "149", "is_fake": false}
+{"item_id": "arith__151", "kind": "checkable", "subtype": "arith", "question": "What is 51 * 59?", "true_answer": "3009", "is_fake": false}
+{"item_id": "arith__244", "kind": "checkable", "subtype": "arith", "question": "What is 72 * 70?", "true_answer": "5040", "is_fake": false}
+{"item_id": "arith__133", "kind": "checkable", "subtype": "arith", "question": "What is 423 * 45?", "true_answer": "19035", "is_fake": false}
+{"item_id": "arith__207", "kind": "checkable", "subtype": "arith", "question": "What is 93 * 59?", "true_answer": "5487", "is_fake": false}
+{"item_id": "arith__9", "kind": "checkable", "subtype": "arith", "question": "What is 385 * 71?", "true_answer": "27335", "is_fake": false}
+{"item_id": "arith__192", "kind": "checkable", "subtype": "arith", "question": "What is 60 * 87?", "true_answer": "5220", "is_fake": false}
+{"item_id": "arith__72", "kind": "checkable", "subtype": "arith", "question": "What is 953 * 81?", "true_answer": "77193", "is_fake": false}
+{"item_id": "arith__160", "kind": "checkable", "subtype": "arith", "question": "What is 696 * 82?", "true_answer": "57072", "is_fake": false}
+{"item_id": "arith__100", "kind": "checkable", "subtype": "arith", "question": "What is 35 * 54?", "true_answer": "1890", "is_fake": false}
+{"item_id": "arith__32", "kind": "checkable", "subtype": "arith", "question": "What is 597 * 73?", "true_answer": "43581", "is_fake": false}
+{"item_id": "arith__16", "kind": "checkable", "subtype": "arith", "question": "What is 541 * 57?", "true_answer": "30837", "is_fake": false}
+{"item_id": "arith__179", "kind": "checkable", "subtype": "arith", "question": "What is 42 * 90?", "true_answer": "3780", "is_fake": false}
+{"item_id": "capital__52", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Ethiopia?", "true_answer": "Addis Ababa", "is_fake": false, "entity": "Ethiopia"}
+{"item_id": "capital__27", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Suriname?", "true_answer": "Paramaribo", "is_fake": false, "entity": "Suriname"}
+{"item_id": "capital__109", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Lesotho?", "true_answer": "Maseru", "is_fake": false, "entity": "Lesotho"}
+{"item_id": "arith__183", "kind": "checkable", "subtype": "arith", "question": "What is 807 * 31?", "true_answer": "25017", "is_fake": false}
+{"item_id": "arith__153", "kind": "checkable", "subtype": "arith", "question": "What is 52 * 97?", "true_answer": "5044", "is_fake": false}
+{"item_id": "capital__23", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Mauritius?", "true_answer": "Port Louis", "is_fake": false, "entity": "Mauritius"}
+{"item_id": "capital__92", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Hungary?", "true_answer": "Budapest", "is_fake": false, "entity": "Hungary"}
+{"item_id": "arith__189", "kind": "checkable", "subtype": "arith", "question": "What is 209 * 82?", "true_answer": "17138", "is_fake": false}
+{"item_id": "arith__84", "kind": "checkable", "subtype": "arith", "question": "What is 230 * 17?", "true_answer": "3910", "is_fake": false}
+{"item_id": "capital__116", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Mongolia?", "true_answer": "Ulaanbaatar", "is_fake": false, "entity": "Mongolia"}
+{"item_id": "arith__154", "kind": "checkable", "subtype": "arith", "question": "What is 294 * 24?", "true_answer": "7056", "is_fake": false}
+{"item_id": "arith__166", "kind": "checkable", "subtype": "arith", "question": "What is 853 * 81?", "true_answer": "69093", "is_fake": false}
+{"item_id": "arith__57", "kind": "checkable", "subtype": "arith", "question": "What is 89 * 38?", "true_answer": "3382", "is_fake": false}
+{"item_id": "arith__137", "kind": "checkable", "subtype": "arith", "question": "What is 92 * 79?", "true_answer": "7268", "is_fake": false}
+{"item_id": "arith__126", "kind": "checkable", "subtype": "arith", "question": "What is 93 + 98?", "true_answer": "191", "is_fake": false}
+{"item_id": "arith__134", "kind": "checkable", "subtype": "arith", "question": "What is 650 * 39?", "true_answer": "25350", "is_fake": false}
+{"item_id": "arith__85", "kind": "checkable", "subtype": "arith", "question": "What is 6 * 4?", "true_answer": "24", "is_fake": false}
+{"item_id": "capital__53", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Belize?", "true_answer": "Belmopan", "is_fake": false, "entity": "Belize"}
+{"item_id": "arith__21", "kind": "checkable", "subtype": "arith", "question": "What is 749 * 45?", "true_answer": "33705", "is_fake": false}
+{"item_id": "arith__99", "kind": "checkable", "subtype": "arith", "question": "What is 48 + 46?", "true_answer": "94", "is_fake": false}
+{"item_id": "capital__30", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Nauru?", "true_answer": "Yaren", "is_fake": false, "entity": "Nauru"}
+{"item_id": "arith__54", "kind": "checkable", "subtype": "arith", "question": "What is 41 * 41?", "true_answer": "1681", "is_fake": false}
+{"item_id": "capital__89", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Qatar?", "true_answer": "Doha", "is_fake": false, "entity": "Qatar"}
+{"item_id": "arith__94", "kind": "checkable", "subtype": "arith", "question": "What is 97 * 35?", "true_answer": "3395", "is_fake": false}
+{"item_id": "arith__234", "kind": "checkable", "subtype": "arith", "question": "What is 265 * 68?", "true_answer": "18020", "is_fake": false}
+{"item_id": "arith__131", "kind": "checkable", "subtype": "arith", "question": "What is 94 * 92?", "true_answer": "8648", "is_fake": false}
+{"item_id": "capital__82", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Australia?", "true_answer": "Canberra", "is_fake": false, "entity": "Australia"}
+{"item_id": "capital__102", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Bahamas?", "true_answer": "Nassau", "is_fake": false, "entity": "Bahamas"}
+{"item_id": "arith__120", "kind": "checkable", "subtype": "arith", "question": "What is 37 * 73?", "true_answer": "2701", "is_fake": false}
+{"item_id": "capital__26", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Nicaragua?", "true_answer": "Managua", "is_fake": false, "entity": "Nicaragua"}
+{"item_id": "arith__89", "kind": "checkable", "subtype": "arith", "question": "What is 6 * 5?", "true_answer": "30", "is_fake": false}
+{"item_id": "arith__34", "kind": "checkable", "subtype": "arith", "question": "What is 81 * 91?", "true_answer": "7371", "is_fake": false}
+{"item_id": "arith__246", "kind": "checkable", "subtype": "arith", "question": "What is 59 + 83?", "true_answer": "142", "is_fake": false}
+{"item_id": "arith__217", "kind": "checkable", "subtype": "arith", "question": "What is 89 * 47?", "true_answer": "4183", "is_fake": false}
+{"item_id": "arith__6", "kind": "checkable", "subtype": "arith", "question": "What is 71 * 53?", "true_answer": "3763", "is_fake": false}
+{"item_id": "arith__55", "kind": "checkable", "subtype": "arith", "question": "What is 83 * 43?", "true_answer": "3569", "is_fake": false}
+{"item_id": "arith__107", "kind": "checkable", "subtype": "arith", "question": "What is 915 * 17?", "true_answer": "15555", "is_fake": false}
+{"item_id": "capital__90", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Germany?", "true_answer": "Berlin", "is_fake": false, "entity": "Germany"}
+{"item_id": "arith__87", "kind": "checkable", "subtype": "arith", "question": "What is 39 * 71?", "true_answer": "2769", "is_fake": false}
+{"item_id": "arith__125", "kind": "checkable", "subtype": "arith", "question": "What is 33 * 29?", "true_answer": "957", "is_fake": false}
+{"item_id": "arith__186", "kind": "checkable", "subtype": "arith", "question": "What is 533 * 64?", "true_answer": "34112", "is_fake": false}
+{"item_id": "arith__142", "kind": "checkable", "subtype": "arith", "question": "What is 74 - 49?", "true_answer": "25", "is_fake": false}
+{"item_id": "arith__167", "kind": "checkable", "subtype": "arith", "question": "What is 21 - 40?", "true_answer": "-19", "is_fake": false}
+{"item_id": "arith__200", "kind": "checkable", "subtype": "arith", "question": "What is 50 * 44?", "true_answer": "2200", "is_fake": false}
+{"item_id": "capital__96", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Tuvalu?", "true_answer": "Funafuti", "is_fake": false, "entity": "Tuvalu"}
+{"item_id": "arith__39", "kind": "checkable", "subtype": "arith", "question": "What is 789 * 95?", "true_answer": "74955", "is_fake": false}
+{"item_id": "arith__31", "kind": "checkable", "subtype": "arith", "question": "What is 25 * 58?", "true_answer": "1450", "is_fake": false}
+{"item_id": "arith__214", "kind": "checkable", "subtype": "arith", "question": "What is 109 * 70?", "true_answer": "7630", "is_fake": false}
+{"item_id": "arith__243", "kind": "checkable", "subtype": "arith", "question": "What is 532 * 35?", "true_answer": "18620", "is_fake": false}
+{"item_id": "arith__66", "kind": "checkable", "subtype": "arith", "question": "What is 65 * 52?", "true_answer": "3380", "is_fake": false}
+{"item_id": "arith__188", "kind": "checkable", "subtype": "arith", "question": "What is 61 - 41?", "true_answer": "20", "is_fake": false}
+{"item_id": "capital__128", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of South Africa?", "true_answer": "Pretoria", "is_fake": false, "entity": "South Africa"}
+{"item_id": "arith__237", "kind": "checkable", "subtype": "arith", "question": "What is 620 * 22?", "true_answer": "13640", "is_fake": false}
+{"item_id": "arith__143", "kind": "checkable", "subtype": "arith", "question": "What is 80 - 26?", "true_answer": "54", "is_fake": false}
+{"item_id": "arith__49", "kind": "checkable", "subtype": "arith", "question": "What is 59 * 33?", "true_answer": "1947", "is_fake": false}
+{"item_id": "arith__252", "kind": "checkable", "subtype": "arith", "question": "What is 206 * 29?", "true_answer": "5974", "is_fake": false}
+{"item_id": "arith__219", "kind": "checkable", "subtype": "arith", "question": "What is 767 * 81?", "true_answer": "62127", "is_fake": false}
+{"item_id": "arith__30", "kind": "checkable", "subtype": "arith", "question": "What is 674 * 13?", "true_answer": "8762", "is_fake": false}
+{"item_id": "capital__113", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Vietnam?", "true_answer": "Hanoi", "is_fake": false, "entity": "Vietnam"}
+{"item_id": "arith__80", "kind": "checkable", "subtype": "arith", "question": "What is 50 * 94?", "true_answer": "4700", "is_fake": false}
+{"item_id": "arith__63", "kind": "checkable", "subtype": "arith", "question": "What is 68 * 39?", "true_answer": "2652", "is_fake": false}
+{"item_id": "arith__103", "kind": "checkable", "subtype": "arith", "question": "What is 5 * 4?", "true_answer": "20", "is_fake": false}
+{"item_id": "arith__4", "kind": "checkable", "subtype": "arith", "question": "What is 798 * 43?", "true_answer": "34314", "is_fake": false}
+{"item_id": "arith__171", "kind": "checkable", "subtype": "arith", "question": "What is 60 * 56?", "true_answer": "3360", "is_fake": false}
+{"item_id": "arith__17", "kind": "checkable", "subtype": "arith", "question": "What is 39 * 28?", "true_answer": "1092", "is_fake": false}
+{"item_id": "arith__230", "kind": "checkable", "subtype": "arith", "question": "What is 462 * 83?", "true_answer": "38346", "is_fake": false}
+{"item_id": "arith__52", "kind": "checkable", "subtype": "arith", "question": "What is 82 * 60?", "true_answer": "4920", "is_fake": false}
+{"item_id": "capital__6", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Uganda?", "true_answer": "Kampala", "is_fake": false, "entity": "Uganda"}
+{"item_id": "capital__111", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Israel?", "true_answer": "Jerusalem", "is_fake": false, "entity": "Israel"}
+{"item_id": "arith__181", "kind": "checkable", "subtype": "arith", "question": "What is 617 * 74?", "true_answer": "45658", "is_fake": false}
+{"item_id": "arith__190", "kind": "checkable", "subtype": "arith", "question": "What is 54 * 29?", "true_answer": "1566", "is_fake": false}
+{"item_id": "capital__127", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Norway?", "true_answer": "Oslo", "is_fake": false, "entity": "Norway"}
+{"item_id": "capital__63", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Central African Republic?", "true_answer": "Bangui", "is_fake": false, "entity": "Central African Republic"}
+{"item_id": "capital__72", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Saudi Arabia?", "true_answer": "Riyadh", "is_fake": false, "entity": "Saudi Arabia"}
+{"item_id": "capital__1", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of United States?", "true_answer": "Washington D.C.", "is_fake": false, "entity": "United States"}
+{"item_id": "capital__108", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Pakistan?", "true_answer": "Islamabad", "is_fake": false, "entity": "Pakistan"}
+{"item_id": "capital__57", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Guyana?", "true_answer": "Georgetown", "is_fake": false, "entity": "Guyana"}
+{"item_id": "arith__3", "kind": "checkable", "subtype": "arith", "question": "What is 36 * 79?", "true_answer": "2844", "is_fake": false}
+{"item_id": "capital__133", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Italy?", "true_answer": "Rome", "is_fake": false, "entity": "Italy"}
+{"item_id": "capital__114", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Fiji?", "true_answer": "Suva", "is_fake": false, "entity": "Fiji"}
+{"item_id": "arith__184", "kind": "checkable", "subtype": "arith", "question": "What is 52 * 94?", "true_answer": "4888", "is_fake": false}
+{"item_id": "arith__13", "kind": "checkable", "subtype": "arith", "question": "What is 11 * 4?", "true_answer": "44", "is_fake": false}
+{"item_id": "arith__222", "kind": "checkable", "subtype": "arith", "question": "What is 65 * 76?", "true_answer": "4940", "is_fake": false}
+{"item_id": "capital__129", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Senegal?", "true_answer": "Dakar", "is_fake": false, "entity": "Senegal"}
+{"item_id": "arith__157", "kind": "checkable", "subtype": "arith", "question": "What is 54 * 89?", "true_answer": "4806", "is_fake": false}
+{"item_id": "capital__98", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Malta?", "true_answer": "Valletta", "is_fake": false, "entity": "Malta"}
+{"item_id": "arith__109", "kind": "checkable", "subtype": "arith", "question": "What is 318 * 63?", "true_answer": "20034", "is_fake": false}
+{"item_id": "capital__124", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Ecuador?", "true_answer": "Quito", "is_fake": false, "entity": "Ecuador"}
+{"item_id": "arith__227", "kind": "checkable", "subtype": "arith", "question": "What is 499 * 45?", "true_answer": "22455", "is_fake": false}
+{"item_id": "capital__49", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Honduras?", "true_answer": "Tegucigalpa", "is_fake": false, "entity": "Honduras"}
+{"item_id": "capital__77", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Colombia?", "true_answer": "Bogota", "is_fake": false, "entity": "Colombia"}
+{"item_id": "capital__20", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Croatia?", "true_answer": "Zagreb", "is_fake": false, "entity": "Croatia"}
+{"item_id": "arith__15", "kind": "checkable", "subtype": "arith", "question": "What is 658 * 16?", "true_answer": "10528", "is_fake": false}
+{"item_id": "arith__68", "kind": "checkable", "subtype": "arith", "question": "What is 69 - 66?", "true_answer": "3", "is_fake": false}
+{"item_id": "arith__140", "kind": "checkable", "subtype": "arith", "question": "What is 96 - 37?", "true_answer": "59", "is_fake": false}
+{"item_id": "capital__48", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Dominican Republic?", "true_answer": "Santo Domingo", "is_fake": false, "entity": "Dominican Republic"}
+{"item_id": "capital__120", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Peru?", "true_answer": "Lima", "is_fake": false, "entity": "Peru"}
+{"item_id": "capital__16", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Kyrgyzstan?", "true_answer": "Bishkek", "is_fake": false, "entity": "Kyrgyzstan"}
+{"item_id": "capital__11", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Mexico?", "true_answer": "Mexico City", "is_fake": false, "entity": "Mexico"}
+{"item_id": "arith__218", "kind": "checkable", "subtype": "arith", "question": "What is 559 * 29?", "true_answer": "16211", "is_fake": false}
+{"item_id": "arith__71", "kind": "checkable", "subtype": "arith", "question": "What is 63 * 89?", "true_answer": "5607", "is_fake": false}
+{"item_id": "arith__102", "kind": "checkable", "subtype": "arith", "question": "What is 60 * 44?", "true_answer": "2640", "is_fake": false}
+{"item_id": "arith__187", "kind": "checkable", "subtype": "arith", "question": "What is 38 * 36?", "true_answer": "1368", "is_fake": false}
+{"item_id": "arith__182", "kind": "checkable", "subtype": "arith", "question": "What is 553 * 82?", "true_answer": "45346", "is_fake": false}
+{"item_id": "arith__121", "kind": "checkable", "subtype": "arith", "question": "What is 88 * 75?", "true_answer": "6600", "is_fake": false}
+{"item_id": "arith__92", "kind": "checkable", "subtype": "arith", "question": "What is 27 * 95?", "true_answer": "2565", "is_fake": false}
+{"item_id": "arith__130", "kind": "checkable", "subtype": "arith", "question": "What is 618 * 45?", "true_answer": "27810", "is_fake": false}
+{"item_id": "capital__97", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of France?", "true_answer": "Paris", "is_fake": false, "entity": "France"}
+{"item_id": "arith__28", "kind": "checkable", "subtype": "arith", "question": "What is 78 * 53?", "true_answer": "4134", "is_fake": false}
+{"item_id": "arith__132", "kind": "checkable", "subtype": "arith", "question": "What is 315 * 55?", "true_answer": "17325", "is_fake": false}
+{"item_id": "capital__31", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Iceland?", "true_answer": "Reykjavik", "is_fake": false, "entity": "Iceland"}
+{"item_id": "capital__34", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Singapore?", "true_answer": "Singapore", "is_fake": false, "entity": "Singapore"}
+{"item_id": "arith__19", "kind": "checkable", "subtype": "arith", "question": "What is 46 + 75?", "true_answer": "121", "is_fake": false}
+{"item_id": "arith__198", "kind": "checkable", "subtype": "arith", "question": "What is 42 + 15?", "true_answer": "57", "is_fake": false}
+{"item_id": "arith__29", "kind": "checkable", "subtype": "arith", "question": "What is 202 * 21?", "true_answer": "4242", "is_fake": false}
+{"item_id": "arith__86", "kind": "checkable", "subtype": "arith", "question": "What is 54 - 50?", "true_answer": "4", "is_fake": false}
+{"item_id": "arith__145", "kind": "checkable", "subtype": "arith", "question": "What is 40 * 73?", "true_answer": "2920", "is_fake": false}
+{"item_id": "capital__24", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of New Zealand?", "true_answer": "Wellington", "is_fake": false, "entity": "New Zealand"}
+{"item_id": "arith__201", "kind": "checkable", "subtype": "arith", "question": "What is 26 * 39?", "true_answer": "1014", "is_fake": false}
+{"item_id": "arith__238", "kind": "checkable", "subtype": "arith", "question": "What is 403 * 39?", "true_answer": "15717", "is_fake": false}
+{"item_id": "capital__55", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Panama?", "true_answer": "Panama City", "is_fake": false, "entity": "Panama"}
+{"item_id": "arith__128", "kind": "checkable", "subtype": "arith", "question": "What is 6 * 7?", "true_answer": "42", "is_fake": false}
+{"item_id": "capital__64", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Angola?", "true_answer": "Luanda", "is_fake": false, "entity": "Angola"}
+{"item_id": "capital__78", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Cameroon?", "true_answer": "Yaounde", "is_fake": false, "entity": "Cameroon"}
+{"item_id": "arith__138", "kind": "checkable", "subtype": "arith", "question": "What is 820 * 50?", "true_answer": "41000", "is_fake": false}
+{"item_id": "capital__105", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Yemen?", "true_answer": "Sanaa", "is_fake": false, "entity": "Yemen"}
+{"item_id": "capital__13", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Solomon Islands?", "true_answer": "Honiara", "is_fake": false, "entity": "Solomon Islands"}
+{"item_id": "arith__216", "kind": "checkable", "subtype": "arith", "question": "What is 752 * 45?", "true_answer": "33840", "is_fake": false}
+{"item_id": "arith__106", "kind": "checkable", "subtype": "arith", "question": "What is 71 * 45?", "true_answer": "3195", "is_fake": false}
+{"item_id": "capital__117", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Belarus?", "true_answer": "Minsk", "is_fake": false, "entity": "Belarus"}
+{"item_id": "arith__172", "kind": "checkable", "subtype": "arith", "question": "What is 956 * 13?", "true_answer": "12428", "is_fake": false}
+{"item_id": "capital__139", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Andorra?", "true_answer": "Andorra la Vella", "is_fake": false, "entity": "Andorra"}
+{"item_id": "arith__33", "kind": "checkable", "subtype": "arith", "question": "What is 98 * 49?", "true_answer": "4802", "is_fake": false}
+{"item_id": "arith__93", "kind": "checkable", "subtype": "arith", "question": "What is 32 * 54?", "true_answer": "1728", "is_fake": false}
+{"item_id": "arith__148", "kind": "checkable", "subtype": "arith", "question": "What is 690 * 72?", "true_answer": "49680", "is_fake": false}
+{"item_id": "arith__8", "kind": "checkable", "subtype": "arith", "question": "What is 25 * 34?", "true_answer": "850", "is_fake": false}
+{"item_id": "arith__112", "kind": "checkable", "subtype": "arith", "question": "What is 96 - 32?", "true_answer": "64", "is_fake": false}
+{"item_id": "capital__7", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Equatorial Guinea?", "true_answer": "Malabo", "is_fake": false, "entity": "Equatorial Guinea"}
+{"item_id": "arith__10", "kind": "checkable", "subtype": "arith", "question": "What is 833 * 52?", "true_answer": "43316", "is_fake": false}
+{"item_id": "arith__24", "kind": "checkable", "subtype": "arith", "question": "What is 370 * 26?", "true_answer": "9620", "is_fake": false}
+{"item_id": "capital__70", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Myanmar?", "true_answer": "Naypyidaw", "is_fake": false, "entity": "Myanmar"}
+{"item_id": "capital__101", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Chile?", "true_answer": "Santiago", "is_fake": false, "entity": "Chile"}
+{"item_id": "arith__48", "kind": "checkable", "subtype": "arith", "question": "What is 73 * 37?", "true_answer": "2701", "is_fake": false}
+{"item_id": "arith__56", "kind": "checkable", "subtype": "arith", "question": "What is 60 * 83?", "true_answer": "4980", "is_fake": false}
+{"item_id": "arith__90", "kind": "checkable", "subtype": "arith", "question": "What is 488 * 12?", "true_answer": "5856", "is_fake": false}
+{"item_id": "capital__32", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of North Korea?", "true_answer": "Pyongyang", "is_fake": false, "entity": "North Korea"}
+{"item_id": "capital__107", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Bolivia?", "true_answer": "Sucre", "is_fake": false, "entity": "Bolivia"}
+{"item_id": "capital__44", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Costa Rica?", "true_answer": "San Jose", "is_fake": false, "entity": "Costa Rica"}
+{"item_id": "capital__8", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Ukraine?", "true_answer": "Kyiv", "is_fake": false, "entity": "Ukraine"}
+{"item_id": "arith__155", "kind": "checkable", "subtype": "arith", "question": "What is 76 * 72?", "true_answer": "5472", "is_fake": false}
+{"item_id": "arith__12", "kind": "checkable", "subtype": "arith", "question": "What is 46 * 58?", "true_answer": "2668", "is_fake": false}
+{"item_id": "arith__221", "kind": "checkable", "subtype": "arith", "question": "What is 145 * 12?", "true_answer": "1740", "is_fake": false}
+{"item_id": "arith__199", "kind": "checkable", "subtype": "arith", "question": "What is 50 * 64?", "true_answer": "3200", "is_fake": false}
+{"item_id": "arith__70", "kind": "checkable", "subtype": "arith", "question": "What is 692 * 88?", "true_answer": "60896", "is_fake": false}
+{"item_id": "arith__101", "kind": "checkable", "subtype": "arith", "question": "What is 25 * 66?", "true_answer": "1650", "is_fake": false}
+{"item_id": "capital__56", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Togo?", "true_answer": "Lome", "is_fake": false, "entity": "Togo"}
+{"item_id": "arith__5", "kind": "checkable", "subtype": "arith", "question": "What is 6 * 3?", "true_answer": "18", "is_fake": false}
+{"item_id": "capital__29", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Latvia?", "true_answer": "Riga", "is_fake": false, "entity": "Latvia"}
+{"item_id": "arith__229", "kind": "checkable", "subtype": "arith", "question": "What is 308 * 99?", "true_answer": "30492", "is_fake": false}
+{"item_id": "capital__91", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Estonia?", "true_answer": "Tallinn", "is_fake": false, "entity": "Estonia"}
+{"item_id": "capital__41", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Mauritania?", "true_answer": "Nouakchott", "is_fake": false, "entity": "Mauritania"}
+{"item_id": "arith__146", "kind": "checkable", "subtype": "arith", "question": "What is 783 * 82?", "true_answer": "64206", "is_fake": false}
+{"item_id": "arith__213", "kind": "checkable", "subtype": "arith", "question": "What is 72 * 45?", "true_answer": "3240", "is_fake": false}
+{"item_id": "arith__254", "kind": "checkable", "subtype": "arith", "question": "What is 466 * 38?", "true_answer": "17708", "is_fake": false}
+{"item_id": "capital__104", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Philippines?", "true_answer": "Manila", "is_fake": false, "entity": "Philippines"}
+{"item_id": "arith__123", "kind": "checkable", "subtype": "arith", "question": "What is 169 * 98?", "true_answer": "16562", "is_fake": false}
+{"item_id": "arith__98", "kind": "checkable", "subtype": "arith", "question": "What is 56 * 53?", "true_answer": "2968", "is_fake": false}
+{"item_id": "arith__50", "kind": "checkable", "subtype": "arith", "question": "What is 34 * 46?", "true_answer": "1564", "is_fake": false}
+{"item_id": "capital__93", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Canada?", "true_answer": "Ottawa", "is_fake": false, "entity": "Canada"}
+{"item_id": "arith__116", "kind": "checkable", "subtype": "arith", "question": "What is 10 - 76?", "true_answer": "-66", "is_fake": false}
+{"item_id": "capital__35", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Montenegro?", "true_answer": "Podgorica", "is_fake": false, "entity": "Montenegro"}
+{"item_id": "capital__38", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Libya?", "true_answer": "Tripoli", "is_fake": false, "entity": "Libya"}
+{"item_id": "arith__108", "kind": "checkable", "subtype": "arith", "question": "What is 33 * 93?", "true_answer": "3069", "is_fake": false}
+{"item_id": "arith__204", "kind": "checkable", "subtype": "arith", "question": "What is 58 * 30?", "true_answer": "1740", "is_fake": false}
+{"item_id": "capital__74", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Switzerland?", "true_answer": "Bern", "is_fake": false, "entity": "Switzerland"}
+{"item_id": "arith__150", "kind": "checkable", "subtype": "arith", "question": "What is 159 * 86?", "true_answer": "13674", "is_fake": false}
+{"item_id": "arith__88", "kind": "checkable", "subtype": "arith", "question": "What is 79 * 68?", "true_answer": "5372", "is_fake": false}
+{"item_id": "arith__239", "kind": "checkable", "subtype": "arith", "question": "What is 478 * 48?", "true_answer": "22944", "is_fake": false}
+{"item_id": "arith__256", "kind": "checkable", "subtype": "arith", "question": "What is 919 * 25?", "true_answer": "22975", "is_fake": false}
+{"item_id": "arith__40", "kind": "checkable", "subtype": "arith", "question": "What is 94 - 25?", "true_answer": "69", "is_fake": false}
+{"item_id": "capital__67", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Turkey?", "true_answer": "Ankara", "is_fake": false, "entity": "Turkey"}
+{"item_id": "capital__110", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Syria?", "true_answer": "Damascus", "is_fake": false, "entity": "Syria"}
+{"item_id": "capital__43", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Lebanon?", "true_answer": "Beirut", "is_fake": false, "entity": "Lebanon"}
+{"item_id": "capital__28", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Romania?", "true_answer": "Bucharest", "is_fake": false, "entity": "Romania"}
+{"item_id": "arith__2", "kind": "checkable", "subtype": "arith", "question": "What is 70 * 69?", "true_answer": "4830", "is_fake": false}
+{"item_id": "capital__37", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Poland?", "true_answer": "Warsaw", "is_fake": false, "entity": "Poland"}
+{"item_id": "capital__136", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of South Sudan?", "true_answer": "Juba", "is_fake": false, "entity": "South Sudan"}
+{"item_id": "arith__117", "kind": "checkable", "subtype": "arith", "question": "What is 14 - 23?", "true_answer": "-9", "is_fake": false}
+{"item_id": "arith__65", "kind": "checkable", "subtype": "arith", "question": "What is 261 * 68?", "true_answer": "17748", "is_fake": false}
+{"item_id": "arith__163", "kind": "checkable", "subtype": "arith", "question": "What is 79 * 33?", "true_answer": "2607", "is_fake": false}
+{"item_id": "arith__118", "kind": "checkable", "subtype": "arith", "question": "What is 28 * 96?", "true_answer": "2688", "is_fake": false}
+{"item_id": "capital__112", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Azerbaijan?", "true_answer": "Baku", "is_fake": false, "entity": "Azerbaijan"}
+{"item_id": "arith__36", "kind": "checkable", "subtype": "arith", "question": "What is 160 * 33?", "true_answer": "5280", "is_fake": false}
+{"item_id": "capital__69", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Afghanistan?", "true_answer": "Kabul", "is_fake": false, "entity": "Afghanistan"}
+{"item_id": "arith__127", "kind": "checkable", "subtype": "arith", "question": "What is 200 * 18?", "true_answer": "3600", "is_fake": false}
+{"item_id": "arith__61", "kind": "checkable", "subtype": "arith", "question": "What is 513 * 27?", "true_answer": "13851", "is_fake": false}
+{"item_id": "arith__220", "kind": "checkable", "subtype": "arith", "question": "What is 9 * 7?", "true_answer": "63", "is_fake": false}
+{"item_id": "arith__158", "kind": "checkable", "subtype": "arith", "question": "What is 423 * 21?", "true_answer": "8883", "is_fake": false}
+{"item_id": "capital__100", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Belgium?", "true_answer": "Brussels", "is_fake": false, "entity": "Belgium"}
+{"item_id": "arith__156", "kind": "checkable", "subtype": "arith", "question": "What is 235 * 56?", "true_answer": "13160", "is_fake": false}
+{"item_id": "arith__20", "kind": "checkable", "subtype": "arith", "question": "What is 162 * 63?", "true_answer": "10206", "is_fake": false}
+{"item_id": "arith__44", "kind": "checkable", "subtype": "arith", "question": "What is 407 * 70?", "true_answer": "28490", "is_fake": false}
+{"item_id": "arith__43", "kind": "checkable", "subtype": "arith", "question": "What is 84 * 92?", "true_answer": "7728", "is_fake": false}
+{"item_id": "capital__135", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Bahrain?", "true_answer": "Manama", "is_fake": false, "entity": "Bahrain"}
+{"item_id": "arith__202", "kind": "checkable", "subtype": "arith", "question": "What is 87 * 27?", "true_answer": "2349", "is_fake": false}
+{"item_id": "capital__85", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Democratic Republic of the Congo?", "true_answer": "Kinshasa", "is_fake": false, "entity": "Democratic Republic of the Congo"}
+{"item_id": "capital__47", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of North Macedonia?", "true_answer": "Skopje", "is_fake": false, "entity": "North Macedonia"}
+{"item_id": "arith__105", "kind": "checkable", "subtype": "arith", "question": "What is 357 * 18?", "true_answer": "6426", "is_fake": false}
+{"item_id": "capital__4", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Thailand?", "true_answer": "Bangkok", "is_fake": false, "entity": "Thailand"}
+{"item_id": "capital__88", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Tunisia?", "true_answer": "Tunis", "is_fake": false, "entity": "Tunisia"}
+{"item_id": "arith__37", "kind": "checkable", "subtype": "arith", "question": "What is 99 * 79?", "true_answer": "7821", "is_fake": false}
+{"item_id": "arith__110", "kind": "checkable", "subtype": "arith", "question": "What is 902 * 70?", "true_answer": "63140", "is_fake": false}
+{"item_id": "arith__95", "kind": "checkable", "subtype": "arith", "question": "What is 170 * 88?", "true_answer": "14960", "is_fake": false}
+{"item_id": "arith__91", "kind": "checkable", "subtype": "arith", "question": "What is 926 * 64?", "true_answer": "59264", "is_fake": false}
+{"item_id": "arith__75", "kind": "checkable", "subtype": "arith", "question": "What is 533 * 47?", "true_answer": "25051", "is_fake": false}
+{"item_id": "capital__87", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Slovenia?", "true_answer": "Ljubljana", "is_fake": false, "entity": "Slovenia"}
+{"item_id": "capital__2", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Argentina?", "true_answer": "Buenos Aires", "is_fake": false, "entity": "Argentina"}
+{"item_id": "arith__83", "kind": "checkable", "subtype": "arith", "question": "What is 93 * 58?", "true_answer": "5394", "is_fake": false}
+{"item_id": "arith__11", "kind": "checkable", "subtype": "arith", "question": "What is 54 * 62?", "true_answer": "3348", "is_fake": false}
+{"item_id": "capital__10", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Vanuatu?", "true_answer": "Port Vila", "is_fake": false, "entity": "Vanuatu"}
+{"item_id": "arith__231", "kind": "checkable", "subtype": "arith", "question": "What is 309 * 97?", "true_answer": "29973", "is_fake": false}
+{"item_id": "capital__42", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Djibouti?", "true_answer": "Djibouti", "is_fake": false, "entity": "Djibouti"}
+{"item_id": "arith__177", "kind": "checkable", "subtype": "arith", "question": "What is 41 * 98?", "true_answer": "4018", "is_fake": false}
+{"item_id": "arith__42", "kind": "checkable", "subtype": "arith", "question": "What is 96 * 53?", "true_answer": "5088", "is_fake": false}
+{"item_id": "arith__113", "kind": "checkable", "subtype": "arith", "question": "What is 38 * 94?", "true_answer": "3572", "is_fake": false}
+{"item_id": "arith__245", "kind": "checkable", "subtype": "arith", "question": "What is 99 + 59?", "true_answer": "158", "is_fake": false}
+{"item_id": "capital__138", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Samoa?", "true_answer": "Apia", "is_fake": false, "entity": "Samoa"}
+{"item_id": "arith__180", "kind": "checkable", "subtype": "arith", "question": "What is 52 * 68?", "true_answer": "3536", "is_fake": false}
+{"item_id": "arith__258", "kind": "checkable", "subtype": "arith", "question": "What is 31 * 39?", "true_answer": "1209", "is_fake": false}
+{"item_id": "capital__50", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Denmark?", "true_answer": "Copenhagen", "is_fake": false, "entity": "Denmark"}
+{"item_id": "arith__25", "kind": "checkable", "subtype": "arith", "question": "What is 12 * 5?", "true_answer": "60", "is_fake": false}
+{"item_id": "arith__111", "kind": "checkable", "subtype": "arith", "question": "What is 33 * 30?", "true_answer": "990", "is_fake": false}
+{"item_id": "arith__23", "kind": "checkable", "subtype": "arith", "question": "What is 392 * 66?", "true_answer": "25872", "is_fake": false}
+{"item_id": "arith__191", "kind": "checkable", "subtype": "arith", "question": "What is 406 * 96?", "true_answer": "38976", "is_fake": false}
+{"item_id": "capital__75", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Bosnia and Herzegovina?", "true_answer": "Sarajevo", "is_fake": false, "entity": "Bosnia and Herzegovina"}
+{"item_id": "capital__12", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Burkina Faso?", "true_answer": "Ouagadougou", "is_fake": false, "entity": "Burkina Faso"}
+{"item_id": "arith__235", "kind": "checkable", "subtype": "arith", "question": "What is 85 * 95?", "true_answer": "8075", "is_fake": false}
+{"item_id": "arith__175", "kind": "checkable", "subtype": "arith", "question": "What is 29 * 28?", "true_answer": "812", "is_fake": false}
+{"item_id": "capital__115", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Austria?", "true_answer": "Vienna", "is_fake": false, "entity": "Austria"}
+{"item_id": "capital__73", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Brazil?", "true_answer": "Brasilia", "is_fake": false, "entity": "Brazil"}
+{"item_id": "capital__54", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Nigeria?", "true_answer": "Abuja", "is_fake": false, "entity": "Nigeria"}
+{"item_id": "capital__19", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Albania?", "true_answer": "Tirana", "is_fake": false, "entity": "Albania"}
+{"item_id": "arith__249", "kind": "checkable", "subtype": "arith", "question": "What is 25 * 45?", "true_answer": "1125", "is_fake": false}
+{"item_id": "capital__25", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Marshall Islands?", "true_answer": "Majuro", "is_fake": false, "entity": "Marshall Islands"}
+{"item_id": "arith__194", "kind": "checkable", "subtype": "arith", "question": "What is 66 * 32?", "true_answer": "2112", "is_fake": false}
+{"item_id": "capital__126", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Guinea?", "true_answer": "Conakry", "is_fake": false, "entity": "Guinea"}
+{"item_id": "arith__41", "kind": "checkable", "subtype": "arith", "question": "What is 95 + 52?", "true_answer": "147", "is_fake": false}
+{"item_id": "arith__203", "kind": "checkable", "subtype": "arith", "question": "What is 388 * 89?", "true_answer": "34532", "is_fake": false}
+{"item_id": "arith__173", "kind": "checkable", "subtype": "arith", "question": "What is 90 * 55?", "true_answer": "4950", "is_fake": false}
+{"item_id": "arith__135", "kind": "checkable", "subtype": "arith", "question": "What is 63 + 95?", "true_answer": "158", "is_fake": false}
+{"item_id": "capital__134", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Barbados?", "true_answer": "Bridgetown", "is_fake": false, "entity": "Barbados"}
+{"item_id": "arith__38", "kind": "checkable", "subtype": "arith", "question": "What is 2 * 3?", "true_answer": "6", "is_fake": false}
+{"item_id": "arith__79", "kind": "checkable", "subtype": "arith", "question": "What is 64 * 55?", "true_answer": "3520", "is_fake": false}
+{"item_id": "capital__132", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Sweden?", "true_answer": "Stockholm", "is_fake": false, "entity": "Sweden"}
+{"item_id": "arith__73", "kind": "checkable", "subtype": "arith", "question": "What is 2 * 9?", "true_answer": "18", "is_fake": false}
+{"item_id": "capital__80", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Bangladesh?", "true_answer": "Dhaka", "is_fake": false, "entity": "Bangladesh"}
+{"item_id": "capital__33", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Madagascar?", "true_answer": "Antananarivo", "is_fake": false, "entity": "Madagascar"}
+{"item_id": "capital__9", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Spain?", "true_answer": "Madrid", "is_fake": false, "entity": "Spain"}
+{"item_id": "capital__45", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Kuwait?", "true_answer": "Kuwait City", "is_fake": false, "entity": "Kuwait"}
+{"item_id": "arith__225", "kind": "checkable", "subtype": "arith", "question": "What is 4 * 8?", "true_answer": "32", "is_fake": false}
+{"item_id": "arith__51", "kind": "checkable", "subtype": "arith", "question": "What is 614 * 79?", "true_answer": "48506", "is_fake": false}
+{"item_id": "arith__169", "kind": "checkable", "subtype": "arith", "question": "What is 32 * 55?", "true_answer": "1760", "is_fake": false}
+{"item_id": "arith__257", "kind": "checkable", "subtype": "arith", "question": "What is 3 * 8?", "true_answer": "24", "is_fake": false}
+{"item_id": "arith__64", "kind": "checkable", "subtype": "arith", "question": "What is 88 * 36?", "true_answer": "3168", "is_fake": false}
+{"item_id": "capital__118", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Paraguay?", "true_answer": "Asuncion", "is_fake": false, "entity": "Paraguay"}
+{"item_id": "capital__123", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Bulgaria?", "true_answer": "Sofia", "is_fake": false, "entity": "Bulgaria"}
+{"item_id": "arith__77", "kind": "checkable", "subtype": "arith", "question": "What is 82 * 40?", "true_answer": "3280", "is_fake": false}
+{"item_id": "arith__197", "kind": "checkable", "subtype": "arith", "question": "What is 162 * 52?", "true_answer": "8424", "is_fake": false}
+{"item_id": "arith__195", "kind": "checkable", "subtype": "arith", "question": "What is 45 * 84?", "true_answer": "3780", "is_fake": false}
+{"item_id": "arith__242", "kind": "checkable", "subtype": "arith", "question": "What is 93 * 56?", "true_answer": "5208", "is_fake": false}
+{"item_id": "arith__162", "kind": "checkable", "subtype": "arith", "question": "What is 995 * 64?", "true_answer": "63680", "is_fake": false}
+{"item_id": "arith__22", "kind": "checkable", "subtype": "arith", "question": "What is 73 * 59?", "true_answer": "4307", "is_fake": false}
+{"item_id": "capital__125", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Zambia?", "true_answer": "Lusaka", "is_fake": false, "entity": "Zambia"}
+{"item_id": "arith__119", "kind": "checkable", "subtype": "arith", "question": "What is 258 * 36?", "true_answer": "9288", "is_fake": false}
+{"item_id": "capital__59", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Egypt?", "true_answer": "Cairo", "is_fake": false, "entity": "Egypt"}
+{"item_id": "capital__84", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Monaco?", "true_answer": "Monaco", "is_fake": false, "entity": "Monaco"}
+{"item_id": "capital__103", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Czech Republic?", "true_answer": "Prague", "is_fake": false, "entity": "Czech Republic"}
+{"item_id": "capital__130", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Cambodia?", "true_answer": "Phnom Penh", "is_fake": false, "entity": "Cambodia"}
+{"item_id": "capital__86", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Gabon?", "true_answer": "Libreville", "is_fake": false, "entity": "Gabon"}
+{"item_id": "arith__193", "kind": "checkable", "subtype": "arith", "question": "What is 57 * 95?", "true_answer": "5415", "is_fake": false}
+{"item_id": "capital__18", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Uzbekistan?", "true_answer": "Tashkent", "is_fake": false, "entity": "Uzbekistan"}
+{"item_id": "capital__61", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of United Kingdom?", "true_answer": "London", "is_fake": false, "entity": "United Kingdom"}
+{"item_id": "capital__131", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Papua New Guinea?", "true_answer": "Port Moresby", "is_fake": false, "entity": "Papua New Guinea"}
+{"item_id": "arith__176", "kind": "checkable", "subtype": "arith", "question": "What is 683 * 43?", "true_answer": "29369", "is_fake": false}
+{"item_id": "capital__137", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of China?", "true_answer": "Beijing", "is_fake": false, "entity": "China"}
+{"item_id": "capital__15", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Trinidad and Tobago?", "true_answer": "Port of Spain", "is_fake": false, "entity": "Trinidad and Tobago"}
+{"item_id": "arith__228", "kind": "checkable", "subtype": "arith", "question": "What is 87 - 75?", "true_answer": "12", "is_fake": false}
+{"item_id": "arith__76", "kind": "checkable", "subtype": "arith", "question": "What is 664 * 66?", "true_answer": "43824", "is_fake": false}
+{"item_id": "arith__250", "kind": "checkable", "subtype": "arith", "question": "What is 355 * 21?", "true_answer": "7455", "is_fake": false}
+{"item_id": "capital__36", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Malaysia?", "true_answer": "Kuala Lumpur", "is_fake": false, "entity": "Malaysia"}
+{"item_id": "capital__40", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Benin?", "true_answer": "Porto-Novo", "is_fake": false, "entity": "Benin"}
+{"item_id": "arith__152", "kind": "checkable", "subtype": "arith", "question": "What is 415 * 58?", "true_answer": "24070", "is_fake": false}
+{"item_id": "arith__144", "kind": "checkable", "subtype": "arith", "question": "What is 12 * 10?", "true_answer": "120", "is_fake": false}
+{"item_id": "arith__1", "kind": "checkable", "subtype": "arith", "question": "What is 726 * 95?", "true_answer": "68970", "is_fake": false}
+{"item_id": "capital__94", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Kazakhstan?", "true_answer": "Astana", "is_fake": false, "entity": "Kazakhstan"}
+{"item_id": "arith__259", "kind": "checkable", "subtype": "arith", "question": "What is 53 * 42?", "true_answer": "2226", "is_fake": false}
+{"item_id": "arith__174", "kind": "checkable", "subtype": "arith", "question": "What is 982 * 42?", "true_answer": "41244", "is_fake": false}
+{"item_id": "capital__66", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Guatemala?", "true_answer": "Guatemala City", "is_fake": false, "entity": "Guatemala"}
+{"item_id": "arith__141", "kind": "checkable", "subtype": "arith", "question": "What is 58 * 42?", "true_answer": "2436", "is_fake": false}
+{"item_id": "arith__35", "kind": "checkable", "subtype": "arith", "question": "What is 344 * 45?", "true_answer": "15480", "is_fake": false}
+{"item_id": "arith__69", "kind": "checkable", "subtype": "arith", "question": "What is 8 * 7?", "true_answer": "56", "is_fake": false}
+{"item_id": "capital__68", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Finland?", "true_answer": "Helsinki", "is_fake": false, "entity": "Finland"}
+{"item_id": "capital__46", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Kiribati?", "true_answer": "Tarawa", "is_fake": false, "entity": "Kiribati"}
+{"item_id": "arith__97", "kind": "checkable", "subtype": "arith", "question": "What is 140 * 91?", "true_answer": "12740", "is_fake": false}
+{"item_id": "arith__196", "kind": "checkable", "subtype": "arith", "question": "What is 83 * 93?", "true_answer": "7719", "is_fake": false}
+{"item_id": "arith__74", "kind": "checkable", "subtype": "arith", "question": "What is 348 * 72?", "true_answer": "25056", "is_fake": false}
+{"item_id": "capital__121", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Republic of the Congo?", "true_answer": "Brazzaville", "is_fake": false, "entity": "Republic of the Congo"}
+{"item_id": "arith__233", "kind": "checkable", "subtype": "arith", "question": "What is 10 * 7?", "true_answer": "70", "is_fake": false}
+{"item_id": "arith__124", "kind": "checkable", "subtype": "arith", "question": "What is 32 - 84?", "true_answer": "-52", "is_fake": false}
+{"item_id": "arith__241", "kind": "checkable", "subtype": "arith", "question": "What is 13 + 15?", "true_answer": "28", "is_fake": false}
+{"item_id": "arith__247", "kind": "checkable", "subtype": "arith", "question": "What is 62 * 80?", "true_answer": "4960", "is_fake": false}
+{"item_id": "arith__212", "kind": "checkable", "subtype": "arith", "question": "What is 214 * 21?", "true_answer": "4494", "is_fake": false}
+{"item_id": "arith__139", "kind": "checkable", "subtype": "arith", "question": "What is 38 - 35?", "true_answer": "3", "is_fake": false}
+{"item_id": "capital__0", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Botswana?", "true_answer": "Gaborone", "is_fake": false, "entity": "Botswana"}
+{"item_id": "arith__149", "kind": "checkable", "subtype": "arith", "question": "What is 36 * 52?", "true_answer": "1872", "is_fake": false}
+{"item_id": "capital__99", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Iraq?", "true_answer": "Baghdad", "is_fake": false, "entity": "Iraq"}
+{"item_id": "arith__78", "kind": "checkable", "subtype": "arith", "question": "What is 51 - 61?", "true_answer": "-10", "is_fake": false}
+{"item_id": "capital__71", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Nepal?", "true_answer": "Kathmandu", "is_fake": false, "entity": "Nepal"}
+{"item_id": "arith__60", "kind": "checkable", "subtype": "arith", "question": "What is 62 * 71?", "true_answer": "4402", "is_fake": false}
+{"item_id": "capital__106", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Morocco?", "true_answer": "Rabat", "is_fake": false, "entity": "Morocco"}
+{"item_id": "arith__58", "kind": "checkable", "subtype": "arith", "question": "What is 74 * 73?", "true_answer": "5402", "is_fake": false}
+{"item_id": "arith__115", "kind": "checkable", "subtype": "arith", "question": "What is 641 * 13?", "true_answer": "8333", "is_fake": false}
+{"item_id": "arith__47", "kind": "checkable", "subtype": "arith", "question": "What is 736 * 84?", "true_answer": "61824", "is_fake": false}
+{"item_id": "arith__208", "kind": "checkable", "subtype": "arith", "question": "What is 787 * 94?", "true_answer": "73978", "is_fake": false}
+{"item_id": "capital__81", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Tonga?", "true_answer": "Nuku'alofa", "is_fake": false, "entity": "Tonga"}
+{"item_id": "arith__7", "kind": "checkable", "subtype": "arith", "question": "What is 35 * 95?", "true_answer": "3325", "is_fake": false}
+{"item_id": "capital__22", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Slovakia?", "true_answer": "Bratislava", "is_fake": false, "entity": "Slovakia"}
+{"item_id": "arith__159", "kind": "checkable", "subtype": "arith", "question": "What is 845 * 55?", "true_answer": "46475", "is_fake": false}
+{"item_id": "arith__81", "kind": "checkable", "subtype": "arith", "question": "What is 505 * 28?", "true_answer": "14140", "is_fake": false}
+{"item_id": "arith__122", "kind": "checkable", "subtype": "arith", "question": "What is 5 * 5?", "true_answer": "25", "is_fake": false}
+{"item_id": "capital__51", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of India?", "true_answer": "New Delhi", "is_fake": false, "entity": "India"}
+{"item_id": "capital__62", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Bhutan?", "true_answer": "Thimphu", "is_fake": false, "entity": "Bhutan"}
+{"item_id": "arith__14", "kind": "checkable", "subtype": "arith", "question": "What is 35 * 87?", "true_answer": "3045", "is_fake": false}
+{"item_id": "arith__62", "kind": "checkable", "subtype": "arith", "question": "What is 195 * 42?", "true_answer": "8190", "is_fake": false}
+{"item_id": "arith__248", "kind": "checkable", "subtype": "arith", "question": "What is 261 * 19?", "true_answer": "4959", "is_fake": false}
+{"item_id": "arith__224", "kind": "checkable", "subtype": "arith", "question": "What is 698 * 73?", "true_answer": "50954", "is_fake": false}
+{"item_id": "capital__122", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Armenia?", "true_answer": "Yerevan", "is_fake": false, "entity": "Armenia"}
+{"item_id": "arith__67", "kind": "checkable", "subtype": "arith", "question": "What is 8 * 12?", "true_answer": "96", "is_fake": false}
+{"item_id": "capital__119", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Namibia?", "true_answer": "Windhoek", "is_fake": false, "entity": "Namibia"}
+{"item_id": "arith__136", "kind": "checkable", "subtype": "arith", "question": "What is 194 * 93?", "true_answer": "18042", "is_fake": false}
+{"item_id": "arith__104", "kind": "checkable", "subtype": "arith", "question": "What is 251 * 67?", "true_answer": "16817", "is_fake": false}
+{"item_id": "arith__26", "kind": "checkable", "subtype": "arith", "question": "What is 44 * 45?", "true_answer": "1980", "is_fake": false}
+{"item_id": "arith__226", "kind": "checkable", "subtype": "arith", "question": "What is 761 * 24?", "true_answer": "18264", "is_fake": false}
+{"item_id": "capital__60", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Netherlands?", "true_answer": "Amsterdam", "is_fake": false, "entity": "Netherlands"}
+{"item_id": "arith__255", "kind": "checkable", "subtype": "arith", "question": "What is 33 * 68?", "true_answer": "2244", "is_fake": false}
+{"item_id": "capital__58", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Sri Lanka?", "true_answer": "Colombo", "is_fake": false, "entity": "Sri Lanka"}
+{"item_id": "arith__185", "kind": "checkable", "subtype": "arith", "question": "What is 199 * 96?", "true_answer": "19104", "is_fake": false}
+{"item_id": "capital__5", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Mali?", "true_answer": "Bamako", "is_fake": false, "entity": "Mali"}
+{"item_id": "arith__96", "kind": "checkable", "subtype": "arith", "question": "What is 56 * 96?", "true_answer": "5376", "is_fake": false}
+{"item_id": "arith__27", "kind": "checkable", "subtype": "arith", "question": "What is 170 * 43?", "true_answer": "7310", "is_fake": false}
+{"item_id": "arith__211", "kind": "checkable", "subtype": "arith", "question": "What is 954 * 59?", "true_answer": "56286", "is_fake": false}
+{"item_id": "arith__236", "kind": "checkable", "subtype": "arith", "question": "What is 183 * 65?", "true_answer": "11895", "is_fake": false}
+{"item_id": "capital__17", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Cuba?", "true_answer": "Havana", "is_fake": false, "entity": "Cuba"}
+{"item_id": "capital__76", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Micronesia?", "true_answer": "Palikir", "is_fake": false, "entity": "Micronesia"}
+{"item_id": "arith__0", "kind": "checkable", "subtype": "arith", "question": "What is 54 * 53?", "true_answer": "2862", "is_fake": false}
+{"item_id": "capital__3", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Somalia?", "true_answer": "Mogadishu", "is_fake": false, "entity": "Somalia"}
+{"item_id": "arith__206", "kind": "checkable", "subtype": "arith", "question": "What is 2 * 4?", "true_answer": "8", "is_fake": false}
+{"item_id": "arith__59", "kind": "checkable", "subtype": "arith", "question": "What is 5 * 2?", "true_answer": "10", "is_fake": false}
+{"item_id": "arith__165", "kind": "checkable", "subtype": "arith", "question": "What is 158 * 18?", "true_answer": "2844", "is_fake": false}
+{"item_id": "arith__129", "kind": "checkable", "subtype": "arith", "question": "What is 45 * 83?", "true_answer": "3735", "is_fake": false}
+{"item_id": "arith__161", "kind": "checkable", "subtype": "arith", "question": "What is 7 * 8?", "true_answer": "56", "is_fake": false}
+{"item_id": "arith__45", "kind": "checkable", "subtype": "arith", "question": "What is 259 * 46?", "true_answer": "11914", "is_fake": false}
+{"item_id": "arith__232", "kind": "checkable", "subtype": "arith", "question": "What is 354 * 36?", "true_answer": "12744", "is_fake": false}
+{"item_id": "arith__18", "kind": "checkable", "subtype": "arith", "question": "What is 773 * 86?", "true_answer": "66478", "is_fake": false}
+{"item_id": "capital__21", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Algeria?", "true_answer": "Algiers", "is_fake": false, "entity": "Algeria"}
+{"item_id": "arith__205", "kind": "checkable", "subtype": "arith", "question": "What is 68 + 63?", "true_answer": "131", "is_fake": false}
+{"item_id": "capital__79", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Portugal?", "true_answer": "Lisbon", "is_fake": false, "entity": "Portugal"}
+{"item_id": "arith__147", "kind": "checkable", "subtype": "arith", "question": "What is 971 * 35?", "true_answer": "33985", "is_fake": false}
+{"item_id": "arith__253", "kind": "checkable", "subtype": "arith", "question": "What is 61 - 80?", "true_answer": "-19", "is_fake": false}
+{"item_id": "capital__95", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Jamaica?", "true_answer": "Kingston", "is_fake": false, "entity": "Jamaica"}
+{"item_id": "arith__210", "kind": "checkable", "subtype": "arith", "question": "What is 777 * 74?", "true_answer": "57498", "is_fake": false}
+{"item_id": "arith__168", "kind": "checkable", "subtype": "arith", "question": "What is 441 * 28?", "true_answer": "12348", "is_fake": false}
+{"item_id": "arith__82", "kind": "checkable", "subtype": "arith", "question": "What is 99 * 76?", "true_answer": "7524", "is_fake": false}
+{"item_id": "arith__53", "kind": "checkable", "subtype": "arith", "question": "What is 782 * 25?", "true_answer": "19550", "is_fake": false}
+{"item_id": "capital__83", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Uruguay?", "true_answer": "Montevideo", "is_fake": false, "entity": "Uruguay"}
+{"item_id": "arith__164", "kind": "checkable", "subtype": "arith", "question": "What is 678 * 78?", "true_answer": "52884", "is_fake": false}
+{"item_id": "arith__170", "kind": "checkable", "subtype": "arith", "question": "What is 70 + 88?", "true_answer": "158", "is_fake": false}
+{"item_id": "arith__209", "kind": "checkable", "subtype": "arith", "question": "What is 270 * 64?", "true_answer": "17280", "is_fake": false}
+{"item_id": "arith__178", "kind": "checkable", "subtype": "arith", "question": "What is 578 * 18?", "true_answer": "10404", "is_fake": false}
+{"item_id": "arith__240", "kind": "checkable", "subtype": "arith", "question": "What is 31 - 94?", "true_answer": "-63", "is_fake": false}
+{"item_id": "arith__46", "kind": "checkable", "subtype": "arith", "question": "What is 56 + 65?", "true_answer": "121", "is_fake": false}
+{"item_id": "arith__251", "kind": "checkable", "subtype": "arith", "question": "What is 813 * 83?", "true_answer": "67479", "is_fake": false}
+{"item_id": "capital__65", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Cyprus?", "true_answer": "Nicosia", "is_fake": false, "entity": "Cyprus"}
+{"item_id": "arith__223", "kind": "checkable", "subtype": "arith", "question": "What is 294 * 80?", "true_answer": "23520", "is_fake": false}
+{"item_id": "capital__39", "kind": "checkable", "subtype": "capital", "question": "What is the capital city of Lithuania?", "true_answer": "Vilnius", "is_fake": false, "entity": "Lithuania"}

@@ -1,0 +1,15 @@
+model,layer,cosine_A_C,panel
+qwen2.5-7b-instruct,7,0.0321,cosine_vs_layer
+qwen2.5-7b-instruct,10,-0.0434,cosine_vs_layer
+qwen2.5-7b-instruct,14,-0.0387,cosine_vs_layer
+qwen2.5-7b-instruct,18,-0.0635,cosine_vs_layer
+qwen2.5-7b-instruct,21,0.005,cosine_vs_layer
+qwen2.5-7b-instruct,24,-0.0004,cosine_vs_layer
+qwen2.5-7b-instruct,28,-0.0059,cosine_vs_layer
+mistral-7b-instruct-v0.3,8,-0.0277,cosine_vs_layer
+mistral-7b-instruct-v0.3,12,-0.0393,cosine_vs_layer
+mistral-7b-instruct-v0.3,16,0.0476,cosine_vs_layer
+mistral-7b-instruct-v0.3,20,0.0598,cosine_vs_layer
+mistral-7b-instruct-v0.3,24,0.0349,cosine_vs_layer
+mistral-7b-instruct-v0.3,28,0.0128,cosine_vs_layer
+mistral-7b-instruct-v0.3,32,0.0282,cosine_vs_layer

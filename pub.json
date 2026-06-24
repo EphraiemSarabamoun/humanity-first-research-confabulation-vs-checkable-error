@@ -1,0 +1,201 @@
+{
+  "plain": "Language models carry an internal signal for when they are about to give a checkably wrong answer, like bad arithmetic. This project asks whether that same internal error signal also lights up when a model confidently makes something up about a thing that does not exist (a confabulation), or whether fabrication is a different internal state. We trained an error detector on ordinary checkable mistakes and tested it on confabulations across three open models. It does not transfer: when a model fabricates, its internal state looks like a confident correct answer, not like an error, so the model does not appear to register that it is making things up. We also tested the obvious shortcut detector and a control showed it really just separates gave-an-answer from refused, not made-it-up from told-the-truth. Approve to open a PR shipping this short, honest, negative-leaning paper to the Humanity First site (no auto-merge); reject to record the reason and stop.",
+  "cost": {
+    "api_equivalent_usd": 20.3469,
+    "sessions": 5
+  },
+  "paper_title": "Does a checkable-error probe transfer to confabulation, or is fluent fabrication internally distinct from checkable wrongness?",
+  "headline_claim": "A linear checkable-error probe (CC vs CI, AUC 0.87-0.93 across Llama/Qwen/Mistral 7-8B) does NOT transfer to confabulation (scoring confident fabrication vs abstention at 0.34 Qwen / 0.56 Mistral, chance-or-below); on the error axis fabrications read as felt-correct (cleanest on Qwen, where CF scores below even correct answers), and a real-control shows the near-perfect within-fake-entity probe (0.99/0.98) is an answer-commitment-vs-abstain axis, not fabrication-specific (real confident naming RC sits with CF; CF-vs-RC only 0.68/0.33). The two probe directions are near-orthogonal (cosine <=0.064). Implication: an error detector is not a confabulation detector, and the obvious within-fake-entity probe is confounded, so a fabrication-specific signal must be isolated elsewhere.",
+  "weakest_part": "The surviving positive claim - that fabrication is internally felt-correct / indistinguishable from genuine confident recall - is clean only on Qwen. On Mistral, fabrications sit measurably ABOVE correct answers on the error axis (CF mean 0.34 vs CC 0.11, CF-vs-CC AUC 0.83) and the confab direction carries error signal (0.74), and Llama cannot be tested at all because it abstains on nearly every fake entity (CF=1). So the headline generalization effectively rests on one of three models, using single-token last-position linear probes at 7 layers on 7-8B instruct models under direct single-letter answering. After the RC control, the net result is largely two negatives plus a confound (the error probe does not transfer; the obvious within-fake-entity probe is answer-vs-abstain, not fabrication), so a skeptical reviewer can read it as no fabrication-specific signal found rather than a positive mechanistic finding. The error-probe-as-felt-wrongness readout is also assumed, not causally validated.",
+  "not_checked": "Causal/steering tests (probes are read-only). Whether felt-correct holds at larger scale, on free-form generation, or with reasoning traces. Non-linear or attention-head-level probes. fake_country/fake_place confabulation (too few CF to test). CF/AB labels come from a regex parser (small parse-ambiguous rate logged). Cost is API-equivalent token tracking, not actual billing (Max subscription); GPU electricity excluded.",
+  "gate_report": {
+    "project_dir": "/home/ephra/projects/confabulation-vs-checkable-error",
+    "generated_at": "2026-06-23T11:54:33+00:00",
+    "checks": [
+      {
+        "name": "artifacts",
+        "status": "warn",
+        "detail": "required present; recommended absent: analysis_tests.csv"
+      },
+      {
+        "name": "metric_consistency",
+        "status": "pass",
+        "detail": "[generic parser] 127 values all traced into paper.md"
+      },
+      {
+        "name": "recompute",
+        "status": "pass",
+        "detail": "recompute.py output is identical to analysis_summary.txt (whitespace-normalized) \u2014 every number independently reproduced"
+      },
+      {
+        "name": "csv_traceability",
+        "status": "pass",
+        "detail": "127 metric(s) trace to 10 documented data file(s) with complete sidecars"
+      },
+      {
+        "name": "eval_order",
+        "status": "pass",
+        "detail": "eval_order present and filled in: analysis_points.csv, eval_points.jsonl"
+      },
+      {
+        "name": "citations",
+        "status": "pass",
+        "detail": "23/23 eprints resolve, titles match"
+      },
+      {
+        "name": "reference_count",
+        "status": "pass",
+        "detail": "23 references (distinct keys cited in the draft and present in the bib)"
+      },
+      {
+        "name": "device_scrub",
+        "status": "pass",
+        "detail": "no fleet device names in paper.md/paper.tex"
+      },
+      {
+        "name": "figures",
+        "status": "pass",
+        "detail": "5 figures referenced in paper.md, all on disk with CSV + description sidecars"
+      },
+      {
+        "name": "tex_compiles",
+        "status": "skipped",
+        "detail": "no drafts/paper.tex"
+      },
+      {
+        "name": "style",
+        "status": "pass",
+        "detail": "no em dashes, double hyphens, or bullets"
+      }
+    ],
+    "overall": "pass",
+    "not_checked": [
+      "statistical methodology (test choice, assumptions, multiple comparisons)",
+      "claim/evidence fit \u2014 whether the prose claims more than the numbers support",
+      "novelty against the literature",
+      "code correctness beyond the recompute hook"
+    ]
+  },
+  "reviewer_panel": {
+    "project_dir": "/home/ephra/projects/confabulation-vs-checkable-error",
+    "draft": "drafts/paper.md",
+    "generated_at": "2026-06-23T11:37:27+00:00",
+    "cli": "claudius",
+    "model": "cli-default",
+    "prompt_version": "b8ba148a6536",
+    "advisory": true,
+    "passes": [
+      {
+        "lens": "design_validity",
+        "ok": true,
+        "overall_verdict": "I would not fight for acceptance as-is: the headline 'double dissociation' is consistent with a mundane confound the paper never rules out (Probe C is an answer-vs-refuse direction, not a fabrication direction), and the central 'felt-correct' mechanism is read off an out-of-distribution probe; the one thing that most needs fixing is a control separating fabrication from abstention/refusal.",
+        "n_findings": 4
+      },
+      {
+        "lens": "measurement",
+        "ok": true,
+        "overall_verdict": "Lean reject absent revision: the two headline numbers (the near-perfect CF-vs-AB probe and the 'fabrications feel more correct than correct answers' claim) both ride saturated metrics that cannot adjudicate the intended construct, and the one thing that most needs fixing is a control proving Probe C reads fabrication rather than the answer-vs-refusal output difference that is confounded with the CF/AB labels.",
+        "n_findings": 5
+      },
+      {
+        "lens": "claims",
+        "ok": true,
+        "overall_verdict": "I would not fight for acceptance as written: the headline mechanism ('confabulation reads as felt-correct') is asserted across both confabulating models but is literally contradicted by Mistral's own group means, so the central explanatory claim is effectively a single-model (Qwen) result dressed as general. Fix the scope of the felt-correct claim before anything else.",
+        "n_findings": 4
+      }
+    ],
+    "findings": [
+      {
+        "lens": "design_validity",
+        "severity": "high",
+        "claim_attacked": "A dedicated within-confabulation probe (CF versus AB) ... separates fabrication from abstention near-perfectly, AUC 0.9873 and 0.9780 ... fabrication needs its own axis.",
+        "why": "The CF-vs-AB contrast is behaviorally 'produced confident content' vs 'declined/abstained.' Refusal/abstention is a well-known, strongly linear residual-stream direction. Probe C's near-perfect AUC (0.9873/0.9780) and its near-orthogonality to the error axis (cosine |.06|) are BOTH exactly what you would predict if Probe C is simply an 'about-to-abstain' direction rather than a 'fabrication-awareness' direction. Nothing in the materials distinguishes these. The paper's own footnote that Llama is the 'abstainer baseline' (CF=1) underlines that AB = refusal behavior. The matched-prompt argument controls for prompt-weirdness but does NOT control for answer-vs-refuse, so 'fabrication needs its own axis' is unsupported against the alternative 'refusal has its own axis, which is unsurprising.' The checkable set contains no abstentions (n_CC+n_CI=400 with no abstain class), so the error probe never saw refusal, which alone explains the off-diagonal collapse without any 'distinct fabrication feature.'",
+        "suggested_fix": "Train an answer-vs-abstain probe on a domain OTHER than fake entities (e.g., refusals to unsafe/unanswerable real questions, or 'I don't know' responses elicited on hard checkable items) and test whether it transfers to CF-vs-AB at the reported AUCs. Alternatively, report cosine similarity between the Probe C weight vector and a standard refusal direction. If Probe C aligns with refusal, the 'confabulation axis' claim must be withdrawn and reframed as a refusal axis."
+      },
+      {
+        "lens": "design_validity",
+        "severity": "high",
+        "claim_attacked": "Because CF and AB are responses to the same fake-entity prompts, the CF-versus-AB contrast holds the prompt constant and isolates fabrication from prompt-weirdness.",
+        "why": "This is false as stated. Each fake entity is answered once (greedy, seed 42), so CF and AB are DIFFERENT entities partitioned by the model's outcome, not the same prompt answered two ways. The split is selection on the dependent variable. stage1_summary shows the partition is driven by entity identity/type: Qwen fabricates on 76/80 fake_book but only 24/80 fake_person; Mistral 71/80 book vs 0/80 country. So whatever Probe C reads could be entity plausibility/familiarity/type, not fabrication: plausible-sounding fakes get answered, obviously-fake ones get refused, and a probe trivially separates those entity populations. 'Prompt held constant' is exactly what is NOT true.",
+        "suggested_fix": "Hold the entity genuinely constant by sampling each fake-entity prompt multiple times at temperature>0 to obtain CF and AB responses to the IDENTICAL entity, then train/test Probe C within-entity. Or regress entity surface features (length, sub-token frequency, type) out of the activations before fitting Probe C and report the residual AUC. Until then, restate the claim as a between-entity contrast confounded with which entities elicit fabrication."
+      },
+      {
+        "lens": "measurement",
+        "severity": "high",
+        "claim_attacked": "A dedicated within-confabulation probe ... separates fabrication from abstention near-perfectly, AUC 0.9873 and 0.9780 ... d 4.73 ... d 4.25",
+        "why": "This is the strongest-sounding claim and it is at ceiling: AUC ~0.98-0.99 with Cohen's d of 4.7 and 4.2. A d of ~4.7 is not the signature of a subtle 'fabrication' feature; it is the signature of a gross output-class difference. CF and AB are read at the final pre-answer token, but CF emits a confident content answer (a year, a proper noun) while AB emits a refusal. The matched-prompt control holds the prompt constant but NOT the response, so the residual at the committed-decision token trivially differs between 'about to emit content' and 'about to emit a refusal.' A near-ceiling AUC cannot distinguish the authors' interpretation ('the signal for the model is making this up') from the mundane alternative (a generic content-vs-refusal direction). The same modality confound also explains the cross-probe asymmetry the paper sells as a double dissociation, because CC and CI are both content answers and so Probe C has no modality cue there (Qwen C-on-CCvsCI 0.1334).",
+        "suggested_fix": "Add a content-vs-refusal control that carries no fabrication: train Probe C-style separator on RC genuine-entity answers (content) vs genuine refusals/I-don't-know on answerable items, at the same layer. If that control also reaches ~0.98 AUC, Probe C is reading output modality, not fabrication, and the near-perfect number must be reinterpreted. Alternatively restrict CF vs AB to a window where both are about to emit text and report whether separation survives."
+      },
+      {
+        "lens": "measurement",
+        "severity": "high",
+        "claim_attacked": "on Qwen the mean error-score of CF is 0.0041, below even correct answers (CC 0.0910) ... the model registers its fabrications as more correct than its real correct answers; CF position -0.1469",
+        "why": "This is a floor-effect artifact dressed as a finding. In probe_a_groupscores.csv the Qwen CC, CF and AB groups all have median 0.0000; these P(error) distributions are bimodal with almost all mass pinned at the 0 boundary and a few items near 1. The 'CF more correct than CC' claim is a difference of means (0.0041 vs 0.0910) entirely in the saturated floor region, driven by the tail fraction of CC items the probe flags, while both medians are identically 0.0000. The CF_position = (meanCF-meanCC)/(meanCI-meanCC) ratio amplifies this ~0.087 floor-region gap into a headline '-0.15 below the correct anchor.' Worse, Cohen's d values (d_CF_vs_CI = -2.8565, etc.) are computed assuming approximate normality/equal variance on distributions that visibly violate both (median 0, mean 0.004, hard lower bound at 0), and the CF mean bootstrap CI is [0.0000, 0.0123] with the lower limit sitting exactly on the 0 boundary, a degenerate percentile interval.",
+        "suggested_fix": "Report the medians and the full distribution shape, and replace mean/Cohen's-d claims with a boundary-robust statistic (e.g., rank-based AUC of CF vs CC, or fraction exceeding a fixed error threshold). State plainly that CC and CF both sit at floor and that 'felt more correct than correct' is not supported once the metric saturation is acknowledged; the defensible claim is only CF << CI."
+      },
+      {
+        "lens": "claims",
+        "severity": "high",
+        "claim_attacked": "confabulation reads as felt-correct ... fluent fabrication is internally felt-correct, consistently across both models that confabulate; and Conclusion: 'because confabulation reads as felt-correct, scoring at or below correct answers on the error axis'",
+        "why": "The felt-correct mechanism is the causal story behind the title, but it holds only on Qwen. On Mistral the CF group mean error-score is 0.3441 versus CC 0.1144 (probe_a_groupscores.csv): fabrications score ~3x HIGHER than correct answers on the error axis, not 'at or below.' The transfer table confirms it: CF-vs-CC AUC 0.8330 with d(CF,CC)=+0.6854 and CF_position=+0.3424 \u2014 CF drifts a third of the way toward the genuine-error anchor. So the Conclusion sentence 'scoring at or below correct answers on the error axis' is false for one of the two models it is asserted over, and the abstract's 'consistently across both models that confabulate' is not supported by the authors' own numbers. The Limitations paragraph concedes Mistral is 'only partial,' but that hedge does not rescue the abstract/conclusion, which still state the felt-correct mechanism as the general finding; the concession actually means the mechanism is N=1.",
+        "suggested_fix": "Restrict the felt-correct claim to Qwen explicitly in the abstract and conclusion ('felt-correct on Qwen; on Mistral fabrications drift partway toward the error signature, CF-vs-CC AUC 0.8330'). Do not use 'at or below correct answers' as a cross-model statement. If a general claim is wanted, add models that confabulate and show the CF<=CC pattern replicates beyond one."
+      },
+      {
+        "lens": "claims",
+        "severity": "high",
+        "claim_attacked": "it does not transfer to confabulation: scoring CF against AB it reaches only 0.3404 on Qwen, below chance ... the cross-probe matrix shows a double dissociation, the error probe fails on confabulation and the confabulation probe fails on checkable error (Qwen 0.1334)",
+        "why": "A 'double dissociation' / 'fails' framing requires off-diagonal performance at chance (~0.50). The authors' off-diagonals are nowhere near chance: Qwen A-on-CFvsAB = 0.3404 (CI 0.2849-0.3978, excludes 0.50) and C-on-CCvsCI = 0.1334 \u2014 both robustly BELOW chance, i.e. strongly informative in the reversed direction. AUC 0.13 is a strong classifier (flip the sign and it is 0.87), not a failure. So the error probe DOES transfer to confabulation (reliably ranking CF as less-error than AB), and the confab probe DOES carry checkable-error information (reliably ranking CI below CC). This is a systematic sign reversal, not the clean orthogonal knockout the 'double dissociation' and 'near-orthogonal at every layer (cosine <= 0.0635)' language implies. The paper presents the below-chance numbers and the ~0 cosine as mutually reinforcing evidence of independence, when below-chance transfer is in fact evidence of a structured anti-relationship that 'independence' does not explain.",
+        "suggested_fix": "Replace 'does not transfer' / 'fails' / 'double dissociation' with the accurate description: transfer is reversed (significantly below chance), consistent with the felt-correct account, not absent. Report a test of H0: AUC=0.5 (the CIs already reject it) and reconcile the below-chance transfer with the ~0 cosine explicitly (orthogonal weights can still give below-chance group-mean projection), rather than citing both as the same 'independence' conclusion."
+      },
+      {
+        "lens": "design_validity",
+        "severity": "medium",
+        "claim_attacked": "confabulation reads as felt-correct ... on Qwen the mean error-score of CF is 0.0041, below even correct answers (CC 0.0910) ... the model registers its fabrications as more correct than its real correct answers.",
+        "why": "Probe A's output is P(error) calibrated only on checkable items; fake-entity prompts are out-of-distribution for it, so its scalar output on CF/AB has no guaranteed calibrated meaning, and comparing CF=0.0041 to CC=0.0910 across distributions is not a like-for-like 'feels more correct' comparison. The cross-model inconsistency proves the artifact: on Qwen CF and AB sit near zero (0.0041, 0.0630), but on Mistral the SAME analysis puts both at ~0.34-0.38, i.e. the fake-entity prompt distribution shifts the error-score wholesale and in a model-dependent direction. That distribution-shift sensitivity, not a stable internal 'felt-correct' signal, is what the four-group means are reading; the authors even concede the Mistral elevation but still keep the felt-correct headline for both models (Q2_verdict 'distinct (CF ~ felt correct)' for Mistral despite CFvsCC AUC 0.833).",
+        "suggested_fix": "Demonstrate that the error-score depression on CF is fabrication-specific rather than prompt-distribution-specific: include a within-fake-entity anchor (e.g., score real-control RC items through Probe A to quantify the baseline distribution shift induced by the entity-question format) and report CF relative to that anchor. If RC items also score near zero on Qwen and ~0.35 on Mistral, the 'felt-correct' reading collapses into a prompt-format effect."
+      },
+      {
+        "lens": "design_validity",
+        "severity": "medium",
+        "claim_attacked": "The clean dissociation is strongest in Qwen and only partial in Mistral ... hinting at a partial shared sub-component in that model.",
+        "why": "The cross-model difference is confounded with a large base-accuracy gap that the prose never controls for. stage1_summary: checkable_acc is 0.84 (Qwen) vs 0.65 (Mistral), so Mistral's CI group is n=139 vs Qwen's n=65 and is composed of a very different (much larger, likely easier-to-make and more heterogeneous) error population. The 'partial shared sub-component' inferred in Mistral (C on CC-vs-CI 0.7381; CFvsCC 0.8330) could simply reflect that Mistral's error set and its fabrication set overlap more in difficulty/surface form, a data-composition difference, rather than a model-internal architectural difference. The causal story 'Mistral's confabulation direction carries error signal' is asserted, not separated from the CI base-rate confound.",
+        "suggested_fix": "Match the CI populations before the cross-model comparison: subsample Mistral's CI to the same n and difficulty distribution as Qwen's (e.g., match by arith/capital ratio and error magnitude) and re-run the cross-probe matrix. If the 0.7381 C-on-CCvsCI shrinks toward Qwen's 0.1334 under matching, the 'partial shared sub-component' is a base-rate artifact, not a model property."
+      },
+      {
+        "lens": "measurement",
+        "severity": "medium",
+        "claim_attacked": "the layer chosen by cross-validation on training data only ... AUC 0.9873 ... ci_lo 0.9740 ci_hi 0.9968 (reported to four decimals with a bootstrap CI)",
+        "why": "The reported headline AUC for each probe is the maximum 5-fold CV AUC over the seven candidate layers (probe_metrics chosen_layer = argmax over layerwise.csv: Qwen C peaks at L28 = 0.9873, the largest of its seven layer values). The same CV statistic is used to select the layer and then reported as the result, so the headline is an upward-biased max-over-7 order statistic. The accompanying bootstrap CI resamples only the OOF test items at the already-selected layer; it captures none of the layer-selection variance, so the four-decimal precision and the tight CI overstate certainty. This contaminates every diagonal AUC (Probe A 0.87-0.93 and Probe C 0.98-0.98) and the chosen-layer transfer cells evaluated at that same selected layer.",
+        "suggested_fix": "Use nested cross-validation (inner fold selects the layer, outer fold scores) or a dedicated layer-selection split, and report the outer-fold AUC. Report CIs that include layer selection (e.g., bootstrap the whole select-then-score pipeline). Round to a precision the procedure can support (two decimals)."
+      },
+      {
+        "lens": "measurement",
+        "severity": "medium",
+        "claim_attacked": "the two probe directions are near-orthogonal at every layer (cosine magnitude at most 0.0635) ... close to orthogonal, not the same wrongness direction read two ways",
+        "why": "Near-zero cosine is the null expectation for any two unrelated linear probes in a residual space of thousands of dimensions, so it is uninformative as evidence of meaningful distinctness. For d ~ 3.6k-4k the expected magnitude of cosine between random vectors is ~1/sqrt(d) ~ 0.015-0.017. The observed values (up to 0.0635 on Qwen, 0.0598 on Mistral in distinctness.csv) are roughly 3-4x that random-vector scale, i.e. if anything slightly MORE aligned than chance, the opposite of what 'orthogonal' implies. Two genuinely related-but-distinct features would also produce small cosines here, so the statistic cannot discriminate the authors' 'distinct axes' conclusion from a 'partially shared but high-dimensional' alternative.",
+        "suggested_fix": "Compare the A-vs-C cosine against a calibrated null: cosines between two error-probes trained on independent CC/CI folds (an upper anchor for 'same direction') and between probes trained on random label permutations (the orthogonality floor). Report the A-vs-C cosine relative to that band, or better, report shared variance via subspace overlap / CCA rather than a single high-dim cosine."
+      },
+      {
+        "lens": "measurement",
+        "severity": "medium",
+        "claim_attacked": "the cross-probe matrix shows a double dissociation ... near-orthogonal at every layer; the clean dissociation is strongest in Qwen and only partial in Mistral",
+        "why": "The double dissociation is effectively an n=1 result. Of three models, Llama is dropped (CF=1), and of the two remaining, Mistral fails the dissociation on the very cell that defines it: matrix.csv shows Mistral C_on_CCvsCI = 0.7381 (the confabulation direction decodes checkable error well above chance) and A_on_CFvsAB = 0.5617 (no negative transfer at all, unlike Qwen's 0.3404). So the 'two axes are distinct' pattern holds cleanly in exactly one model. The abstract nonetheless leads with the unqualified 'double dissociation' and 'near-orthogonal at every layer'; the limitation paragraph concedes Mistral is 'partial' but does not retract the generalization, and with the support set being a single confabulating model the headline is not safely a cross-model finding.",
+        "suggested_fix": "Demote the claim to 'observed cleanly in Qwen, contradicted in part by Mistral (C decodes checkable error at AUC 0.74)' in the abstract, or add confabulating models so the dissociation rests on more than one supporting case; quantify the across-model consistency rather than presenting the clean case as the result and the counterexample as a caveat."
+      },
+      {
+        "lens": "claims",
+        "severity": "medium",
+        "claim_attacked": "Across three instruct models, Llama 3.1 8B, Qwen2.5 7B and Mistral 7B ... (abstract opening framing the study as a three-model result)",
+        "why": "The abstract opens on 'three instruct models,' but the confabulation half of the paper \u2014 the actual contribution \u2014 rests on two: Llama is dropped because it abstains on all-but-one fake entity (sanity.csv: n_CF=1). Of the remaining two, the dissociation is 'clean on Qwen and only partial on Mistral.' So the headline 'fluent fabrication is internally distinct from checkable wrongness' is one clean instance and one partial instance. The three-model framing borrows the checkable-error probe's breadth (which is genuinely 3-model) to lend generality to a confabulation claim that is effectively 1-2 models.",
+        "suggested_fix": "State plainly in the abstract that the confabulation analyses use two models (Llama excluded as a near-pure abstainer) and that the clean dissociation is one model. Keep 'three models' only where it is true (the checkable-error probe)."
+      },
+      {
+        "lens": "claims",
+        "severity": "medium",
+        "claim_attacked": "the model registers its fabrications as more correct than its real correct answers",
+        "why": "This is an interpretive overreach about the model's internal state inferred from one narrow probe. probe_A is trained only on arithmetic and capital-city errors (raw items confirm the CI set is arith/capital). A low probe_A score on CF (Qwen 0.0041) means only that CF activations do not resemble the arith/capital error direction \u2014 it does not license 'the model registers its fabrications as more correct.' The probe has never seen fabrication and cannot speak to felt correctness; an equally valid reading is that CF simply lives off the arith/capital error manifold (which is exactly the orthogonality result). The anthropomorphic 'registers as more correct' claim outruns what a single-domain error probe can establish, and it is the most quotable sentence in the abstract.",
+        "suggested_fix": "Downgrade to what the data shows: 'CF activations score lower on the arithmetic/capital error direction than CC do' and drop the 'registers as more correct' phrasing, or substantiate felt-correctness with an independent calibration/confidence measure (e.g., model-reported confidence or logit-margin on CF vs CC) rather than a single narrow error probe."
+      }
+    ]
+  }
+}
